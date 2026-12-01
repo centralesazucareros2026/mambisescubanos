@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Manuel de Quesada | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>Manuel de Quesada</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>Manuel de Quesada</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>Por sus errores únicamente no deben ser juzgados los hombres; ni por sus actos de grandeza. ¿Es el hombre mezcla de lobo y paloma? ¿ Tiene el hombre horas en que parece hecho de luz, y horas en que es todo sombra? Pues no juzguemos de él, de su vida toda, porque lo vimos cuando mordía ni porque lo vimos cuando acariciaba. Pongamos a un lado sus pecados y a otro lado sus virtudes. Y si son más aquéllos— más en gran proporción—dejémosle en silencio perpetuo, en olvido perenne, que no hay castigo mayor. Pero si son más sus virtudes, o están en igualdad con sus pecados, recordémosle y perpetuemos su memoria. A Manuel de Quesada es injusto verlo siempre loco de mando, o engordando vicios, y no frente al enemigo, retando la muerte. Fué general en jefe del Ejército Libertador, el primer general en jefe del Ejército Libertador en la guerra de los diez años, y muy pocos de sus compatriotas saben de él, y si saben, es sólo de cuanto lo empequeñece, no de lo que lo levanta y hace merecedor a un sitio en el panteón de nuestros héroes y de nuestros mártires. ..</p><p>En la ciudad de Puerto Príncipe, Camagtiey, nació, y en la misma ciudad se deslizaron, tranquilamente, los primeros años de su vida. Estudios no hizo muchos. Cuando el pronunciamiento de Joaquín de Agüero en 1851, aunque muy joven, se vio comprometido, viéndose, para escapar de la cárcel, o quizás de la muerte, en la necesidad de huir, y permanecer oculto algún tiempo. Tan pronto le fue dable se dirigió a los Estados Unidos, y de allí a México, adonde llegó en momentos en que, divididos en dos bandos los nativos—liberales y clericales—, se hacían la guerra. Al poco tiempo de estar allí se pone al servicio de los primeros, y en breve, en gracia de su valor y su fortuna, logra el grado de general. Con este mismo grado peleó más tarde en contra de las fuerzas del Emperador Maximiliano. A Quesada cúpole, en México, el honor de dirigir la primer batalla frente a los invasores franceses en la Rinconada, cerca de Veracruz. En la patria de Hidalgo desempeñó también el cargo de Gobernador militar de distintos estados. Cansado de tanta lucha, abandona a México en 1867, para ir a New York, donde, al enterarse de que en Cuba se conspira en favor de la independencia, comienza a laborar enamorado de esa idea. Con los escasos recursos qúe tenía envía de emisario a Cuba al joven Bernabé de Varona, luego general gloriosísimo de la revolución iniciada en Yara, para que preparase los ánimos. Quesada era tanto, arriba a Nue vitas a bordo de una goleta, con el propósito de desembarcar, si era que había llegado el momento de combatir. Pero después de entrevistarse con el comisionado que le envió Napoleón Arango, jefe de la conspiración en el Camagüey, se vuelve rumbo a New York.</p><p>En New York lo sorprende, en octubre del 68, la noticia de haber estallado en Cuba la revolución, y sin pérdida de tiempo se dirige a Nassau, donde, gracias al patriotismo ejemplar del rico camagüeyano Martín Castillo, que dio toda su fortuna para comprar los armamentos necesarios, pudo organizar una valiosa expedición, y desembarcar al frente de ella, en Guanaja, territorio del Camagiiey. Entre los expedicionarios de Quesada se encontraba una legión de jóvenes habaneros, exdiscípulos casi todos del ilustre Don José de la Luz y Caballero: entre otros, Antonio Zambrana, Manuel Sanguily, Julio Sanguily, Luis Victoriano Betancourt, Bafael Morales, Pérez Trujillo, José Payán y tantos y tantos que luego fueron grandes figuras de la revolución. La presencia de Quesada en los campos de la incipiente lucha fue saludada como aurora de triunfo, como signo de victoria. Sus campañas de México, su figura atrayente, simpática en alto grado, hacían de él la encarnación de un caudillo.</p><p>Al desembarcar el general Quesada, se vio en la necesidad de sostener combate, al mando de su hueste bisoña, con los españoles, dando en ese encuentro muestras de valor y de habilidad militar, lo que le reafirmó el prestigio de que venía aureolado. Fué allí donde, envuelto en el humo de los primeros disparos, aspiró el infame perfume de las adulaciones. Los viles, que en ninguna parte faltan, y menos alrededor de los que triunfan y mandan, lo quisieron endiosar, y le recomendaron—ya que era insustituible—que no volviera a exponer su vida, que se cuidara más del peligro. Quesada, desde entonces se cuidó, y eso hizo que sus soldados no pelearan luego con el brío y entusiasmo con que pelean cuando ven el jefe a la cabeza, enseñando el primero cómo se mata y cómo se muere. ¡ Ah, la adulación hace de hombres capaces unos ineptos, y de hombres sin coraje unos tiranos! ¡Ah, la adulación, como embriagante licor, desvanece las cabezas fuertes, y a las débiles, las vuelve locas!</p><p>Constituida la República el 10 de abril de 1869, fue electo Presidente Carlos Manuel de Céspedes y general en jefe del Ejército, Manuel de Quesada, ambos por aclamación unánime de la Cámara de representantes. Tanto Céspedes como Quesada pronunciaron elocuentes palabras de agradecimiento. Dice un testigo presencial de aquella escena, que el general Quesada, puesto de pie y con la manos apoyadas sobre la empuñadura del sable, con voz muy reposada balbuceó, más que dijo: “Coinciudadanos: Con orgullo recibo de vuestras manos esta espada, no como distintivo del puesto distinguido a que me eleváis, sino como un emblema del deber que me habéis impuesto. De hoy más, compañera inseparable de mis esfuerzos, será un símbolo que me recuerde, si olvidarlo pudie re, la sagrada misión que la patria, por vuestra mediación, me ha encomendado. Juro, sobre su’ empuñadura, que esta espada entrará con vosotros triunfante al Capitolio de los libres, o la encontraréis en el campo de batalla al lado de mi cadáver”. Tal fue el discurso de Quesada.</p><p>Desgraciadamente, meses después comenzó a forjar planes para erigirse en dictador. Cuando el ataque a las Tunas, ataque sin provecho, que costó mucha preciosa sangre cubana, algunos diputados lo llamaron a la Cámara con objeto de deponerlo; pero ese día pudo justificarse de los cargos que se le hicieron. Pudo, después de dar explicaciones, continuar mereciendo la confianza de la Cámara. Pero ya estaba en la pendiente. A poco redacta un escrito, dirigido a la Cámara, solicitando mayores facultades. El Representante que se le había ofrecido para presentarlo a la consideración de sus compañeros se lo devolvió diciéndole que en su escrito veía el espíritu de Napoleón el pequeño, antes del golpe de estado.</p><p>Vinieron luego las quejas producidas por militares y simples ciudadanos, poniendo de manifiesto sus extralimitaciones e injusticias. Sabedor de esto Quesada, convoca a los jefes y ofiPróceres 10 cíales de más prestigio en el Camagíiey para una reunión que había de celebrarse en la finca nombrada el Horcón de Na jasa. A esta junta asistieron no solamente los jefes y oficiales invitados, sino también otros que no lo habían sido, entre ellos, algunos Representantes. Quesada expuso la necesidad, para que la revolución marchara triunfante, de que se echaran a un lado las leyes y lo dejaran obrar conforme a su criterio. Y agregó que, de no aceptarse su modo de pensar, presentaría la dimisión del cargo que venía desempeñando. Dos días se estuvo discutiendo su demanda, dando por resultado definitivo que al siguiente de terminada la referida junta, la Cámara se reuniera y acordara por unanimidad deponer a Manuel de Quesada del cargo de general en jefe del Ejército de la República de Cuba.</p><p>Terminada la sesión en que la Cámara tomó acuerdo tan trascendental, recibió ésta la renuncia de Quesada, escrita en términos elevados. La Cámara no quiso aceptársela, sino comunicarle, como así lo hizo, su destitución. Fué entonces que Quesada dio pruebas de noble patriotismo, pues, aunque lo rodearon partidarios decididos, excitándolo a que colgara a los chiquillos representantes que lo habían depuesto, acató sereno, resignado, el correctivo, declarando a los que a hacer tal cosa le invitaban que había que guardar ese coraje y fuerza para pelear en contra del enemigo común.</p><p>El Presidente Carlos Manuel de Céspedes, que sintió de veras el rigor empleado por la Cámara con Quesada, lo llevó a su lado, nombrándolo, semanas después, enviado especial en el extranjero. El 28 de enero de 1870 abandona Quesada las playas cubanas, acompañado de su ayudante el coronel Adolfo Varona, y a los pocos días llega a Nassau, y más tarde a New York, en donde se le hizo un entusiasta recibimiento. En New York existía una Junta Revolucionaria de la cual era Presidente Miguel de Aldama, y residía además Morales Lemus, Ministro de Cuba en Washington. Esto, y el hallarse aquella emigración desorganizada, dio por resultado que la más honda división reinase a poco entre los valiosos elementos que debían cooperar juntos al triunfo de la causa de todos. Poco feliz estuvo Quesada al publicar en New York un informe en inglés, en el que contaba—lo que no era cierto—que en una ocasión se había visto obligado a pasar por las armas a quinientos soldados españoles. Haciéndose la guerra unos a otros se mantenían los cubanos en New York, peleando con rabia sorda por más o menos atribuciones, en tanto que en la tierra madre morían a diario, sin medios de defensa, hermanos heroicos. Al fin el general Quesada pudo organizar y despachar, a las órdenes de su hermano Rafael, una expedición, la cual desembarcó felizmente en Cuba.</p><p>Después de esto llega Aguilera a New York con el propósito de poner paz entre los cubanos emigrados, de acallar las discordias, y Quesada, el primero, resigna ante el nuevo Enviado todos sus poderes y facultades, entregándole las propiedades de la República que se hallaban en su poder. Tres años pasa en New York, prestando los servicios que podía, hasta que en 1874, en compañía de Antonio Zambrana, sale en peregrinación por algunas Repúblicas de la América, en solicitud de apoyo para su pueblo en guerra por la libertad e independencia.</p><p>No le fue dable volver a Cuba, a combatir a los amos de su patria y matadores sin conciencia de su hijo, expedicionario del Virginius. Firmada la paz, se fue a Costa Rica, donde exhaló, ocho años después, el último suspiro. Sus restos mortales están allá, en la tierra que amparó como a hijos a muchos cubanos, tierra tal vez más piadosa para él que su propia tierra. Allá, en Costa Rica, florón de libertades, se libertó él también. La muerte es una emancipadora : ella libra en ocasiones a los hombres de caer entre las insidias ajenas o las propias debilidades ...</p><p>Referencia MLA: Carbonell, Néstor. “Manuel de Quesada.” Próceres: Ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 235–242.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>

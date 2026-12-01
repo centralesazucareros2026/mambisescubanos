@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Francisco Vicente Aguilera | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>Francisco Vicente Aguilera</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>Francisco Vicente Aguilera</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>Hay hombres que son en la vida de los pueblos como jalones que señalan jornadas de gloria y de martirio. Aguilera es uno de ésos. Pensar en él, asomarse a su vida, es asistir a las pascuas de la libertad de Cuba, al viacrucis sangriento de sus defensores, y a su calvario. Aguilera fue uno de los caballeros sublimes del 10 de octubre de 1868,—día primero en el calendario de nuestro honor. Evocar su figura—alto y delgado y con la barba por el pecho—es verlo atravesar montes y visitar caseríos predicando, nuevo Cristo, la doctrina revolucionaria; es verlo, adolorida el alma por íntimas contrariedades, echarse selva adentro a encarar el peligro y la muerte, seguido de un puñado de bravos; es verlo, en fin, allá en el Norte frío, morir, más que de enfermedad, de la tristeza y horror de contemplar a sus paisanos entretenidos en dimes y diretes, dándose empujones y mordidas, mientras en la isla mártir encapotadas nubes anunciaban la caída de los héroes en el desamparo y la indigencia.</p><p>Bayamés era Aguilera, lo mismo que Céspedes. Fueron sus padres personas distinguidas y acomodadas. En Santiago de Cuba recibió instrucción primaria. En La Habana, y en el colegio Carraguao, colegio de que era uno de los profesores el ilustre prócer José Silverio Jorrín, instrucción superior. Hombre ya, ansioso de conocer y vivir la verdadera democracia, de la que fue un enamorado fervoroso, viajó por los Estados Unidos, entonces en plena era de republicanismo verdadero. De regreso en Bayamo, vio morir a su padre, y contrajo matrimonio. Dueño de inmensa fortuna, todo parecía sonreírle. Y no era así: en el pecho, el dolor de su patria esclava no lo dejaba dormir tranquilo, y en las noches insomnes, tendía en vano los brazos como queriendo levantarla de la abyección y la miseria.</p><p>De maneras suaves, de poco hablar, bondadoso hasta la exageración, nadie lo hubiera creído capaz de la firmeza y tenacidad que poseía. Sus virtudes le granjearon una envidiable popularidad: en la comarca, y en muchas leguas a la redonda, era Aguilera como el patriarca bien amado. Una ocasión fue nombrado Alcalde ordinario de su pueblo. Y durante el tiempo que desempeñó ese cargo, fue más que juez, el amigo fraternal de todos. Dos que iban a verlo reñidos, salían amigos. Ese era su modo de hacer justicia. Una vez en que se vio, conforme a la ley, en la necesidad de condenar a un hombre pobre, pagó él la multa. Del prestigio que gozaba entre los suyos, y aun entre los mismos enemigos, dice mucho la siguiente anécdota: se celebraban en Bayamo las fiestas de San Juan, fiestas que entonces tenían en toda Cuba gran pompa y resonancia. Recorrían la ciudad distintas comparsas: de pronto, de una de ellas se escapa un grito: ¡Viva la libertad! Denunciado al Gobernador el hecho, y acusado de haber dado ese grito el propio Aguilera, fue llamado éste a su presencia. Y al preguntarle el Gobernador:—¿Fué usted, Aguilera, el que profirió semejante grito? El contestó, seguro de su valer: —Dios nos libre a todos, señor Gobernador, de que yo dé ese grito!</p><p>Aguilera estuvo comprometido cuando la conspiración de Joaquín Agüero—el del Camagüey. Si no lo secundó, fue porque hallándose su madre en grave estado de salud, no se encontró con valor suficiente para abandonarla. Su amor de hijo era tanto, que—cuentan—juró entonces no mezclarse en otra conspiración mientras ella viviera.</p><p>En viaje de recreo, estuvo en Inglaterra, Francia e Italia. Después volvió a su pueblo natal, donde, teniendo por único objetivo la independencia de su país, abrió un expendio de carne, a cuyo frente puso a un hombre de toda su confianza, a Francisco Agüero, con el encargo de conquistarse las simpatías de todos los vecinos del término, lo que logró aquel con creces. Aguilera perdió, es decir, gastó en sostener aquel expendio de carne, una gran cantidad de dinero; pero ganó lo que él quería: mucha voluntad y mucho brazo para la hora de la arremetida.</p><p>A principios del año 1867 comenzó sus primeros trabajos de conspiración. A poco era un reguero de pólvora la isla, pues había mandado comisiones a las Villas, a La Habana y Camagüey. Cuando llegó el año de 1868, la revolución era inminente: se sentía palpitar en las entrañas de la tierra. Fué entonces que ingresó Céspedes en el número de los conjurados. Así llega el 10 de octubre, y Céspedes, impelido a alzarse el primero, aparece como la cabeza de la revolución. Aguilera, que la había como tejido con sus manos, no se pone, sin embargo, a pensar en esto, y se fue también, sin preocuparse del puesto que iba a ocupar. ¡Los puestos no le importaban: lo que quería él era servir! Para aquel hombre no era la patria un comodín: si por inconsecuencias del destino no podía ser el primero, sería el segundo, o no sería más que uno de tantos. Así, resuelto y limpio de pequeñeces, se echó al monte, seguido de sus amigos y esclavos, a sangrar y a morir por el decoro y la libertad.</p><p>¡A qué grandes pruebas se vio sometido Aguilera! Primero en la contienda: más tarde en la emigración. Si la patria no hubiera sido para él una religión, quizás hubiera discutido lauros y preeminencias. Pero él no era más que un patriota, capaz del mayor sacrificio por la felicidad de su tierra. Cuando se le impuso salir del campo, donde ya se moría a diario por la redención, salió sin replicar. Si era Cuba quien mandaba, obedecer era su lema. La emigración era, en aquella época, un nido de culebras y águilas. Aguilera fue allí a sufrir. Allí vivió decepcionado, ¡él, tan lleno de ilusiones siempre! y murió comido de pesares. Pero no ha muerto; hemos dicho mal. La muerte es la proveedora del olvido, mas también de la gloria. Conquistar fama es prolongar la existencia, porque aun estando muerto, se vive en la memoria de los demás. La gloria sigue a los héroes, pero no abandona a los mártires. Ahí está Cristo. Ahí está Aguilera…</p><h3>Referencia bibliográfica (MLA)</h3><p>Carbonell, Néstor. “Francisco Vicente Aguilera.” Próceres: ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 25–29.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>

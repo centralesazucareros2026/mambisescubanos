@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Honorato del Castillo | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>Honorato del Castillo</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>Honorato del Castillo</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>Nació el 30 de noviembre de 1838.—Murió el 20 de julio de 1869.</p><p>Pasó Honorato del Castillo por los campos de la revolución iniciada en Yara, gallardo, varonil, puro, bueno. Un año apenas vivió la vida del rebelde, la vida de la libertad—ya que no la del derecho. Durante ese tiempo, mostróse apto para la guerra, capaz de la abnegación y el sacrificio. Cuantos le conocieron en los días aquellos, dicen de su amor vehemente por la patria, y de su ansia perenne de concordia y de justicia. Lleno de conmovedora ternura hablaba de él uno que ya le hace compañía en el silencio glorioso: Serafín Sánchez. Y como si lo estuviera viendo todavía, de cara, al peligro o descabezando discordias, lo evoca con cariño Manuel Sanguily, a quien ni púas de escorpiones, ni venenos, han secado el corazón.</p><p>Sancti Spíritus fue su cuna. En la vieja ciudad que baña el Yayabo vino al mundo Honorato del Castillo. En el colegio de Miguel Cabrera y Toledo, antiguo profesor, aprendió las primeras letras. Luego, en el del presbítero José Benito Ortigueira, amplió sus conocimientos, y por último, en el superior de Montiniano Cañizares, terminó sus estudios. Tanto empeño puso en aprender, tanto amor demostró por los libros en ese tiempo, que su débil naturaleza pareció quebrantarse. Deseosos sus padres de que se repusiera, lo llevaron al campo, a una finca, al lado de sus hermanos. Allí, al cabo de unos meses, se sintió enfermo de veras, nostálgico del bullicio y ajetreo de la ciudad y de la grata compañía de sus libros. Aquel muchacho, pálido y de estrechas espaldas, solo pensaba en aprender. Tenía sed, hambre de cultura. Ansioso de apagar esa sed, de mitigar esa hambre, trasladóse a la Habana, ingresando como pasante en el colegio El Salvador de José de la Luz y Caballero, al mismo tiempo que cursaba en la Universidad la carrera de medicina.</p><p>Tanto en el colegio del Maestro inmortal como en la Universidad, supo Honorato del Castillo ganarse el afecto y la consideración de profesores y condiscípulos. Y como el sentimiento de la patria germinaba en su corazón, conspiró y paseó entre sus compañeros la bandera de los santos ideales. Graduado de profesor, no así de médico, volvió al pueblo natal a dirigir una escuela, dirección que abandonó para fundar con Cañizares y Ramírez un colegio de primera y segunda enseñanza. Apenas abierto este colegio, sus conterráneos le encomendaron la educación de sus hijos. Muchos fueron los cerebros espirituanos de aquel tiempo que recibieron de él las aguas bautismales. Hay curas de almas, y curas de mentes. Honorato del Castillo era de los dos, porque era bueno y sabía...</p><p>Invitado por José de la Luz y Caballero a ocupar un puesto en El Salvador, abandonó de nuevo a Sancti Spíritus. Al lado del venerado mentor y rodeado de una juventud brillante, se ampliaron más, y más se arraigaron en su conciencia de cubano, los ideales separatistas. En la Habana entonces, a la vez que daba clases como profesor y cursaba en la Universidad la carrera de medicina, era miembro de una sociedad llamada del vientre libre, sociedad que arrancó muchas negras criaturas a la férrea garra de la servidumbre. En el colegio de José de la Luz y Caballero conoció y aprendió a amar a Julio y Manuel Sanguily, a Luis Ayesterán, a Marcos García y a otros, que más tarde encontraría defendiendo con las armas en la mano la libertad e independencia de la patria.</p><p>El año de 1866 hizo un viaje a los Estados Unidos, del cual regresó hablando perfectamente inglés y henchido el pecho de aire puro de democracia. En la Habana de nuevo, y después de haberse graduado de doctor en medicina, lo sorprendió la noticia de la sublevación en Yara de Carlos Manuel de Céspedes. Apenas supo Honorato del Castillo que ya en Cuba, su patria, se peleaba por la redención, sintió ardientemente el deseo de ser uno más en el ejército libertador. Como un loco se agitaba, ideando la manera de realizar sus sueños. Por las vías regulares, estaba cierto de no poder llegar a ninguna de las poblaciones rodeadas por los cubanos rebeldes. De intentarlo, seguro estaba de caer en manos de la policía.</p><p>Para despistar a sus perseguidores, embarcóse, junto con Luis Ayesterán y Marcos García, en un barco costero, con nombre supuesto. De este modo pudo llegar a Caibarién, de donde pasó a San Juan de los Remedios y más tarde a Sancti Spíritus. Cuando se vio entre los suyos, entre sus camaradas y amigos, dio comienzo a la tarea de levantar en armas aquella comarca. Desde una finca cercana a la población, fue preparando los espíritus para la lucha. Sus agentes, regados por toda la jurisdicción, iban, cuando no él personalmente, tocando las almas, poniendo en pie los hombres. En enero de 1869, temeroso de una denuncia, pasó al Camagüey. En esta región abrazó a Ignacio Agramonte, ya a caballo. Y cuando en febrero de 1869 supo que el movimiento de las Villas estaba ya para estallar, corrió a Sancti Spíritus a ponerse al frente de sus fuerzas. Más de dos mil hombres se le unieron al momento, pero solo unos pocos con armas. La falta de armamento no fue, sin embargo, óbice para que Honorato del Castillo entablara combate con el enemigo. Con valor sereno y decisión y gallardía insuperable, se batió una y otra ocasión.</p><p>Con Eduardo Machado, Miguel Jerónimo Gutiérrez y Antonio Lorda, representó a las Villas en la Asamblea constituyente reunida en Guáimaro el 10 de abril de 1869. Proclamada la República, renunció el cargo de Diputado para que había sido nombrado, y marchó, como general de división y primer jefe del distrito de Sancti Spíritus a ponerse al frente de sus antiguas fuerzas y combatir sin descanso. De vuelta en sus campamentos, ocúpase de reclutar hombres, armas y caballos y de dar a sus tropas organización y disciplina militar, y todo esto, sin dejar de pelear, de hacerse sentir por el enemigo.</p><p>Honorato del Castillo jamás rehuyó el encuentro. Cada vez que supo de una fuerza española, le salió al paso. A la salida de Morón, estuvo peleando contra el coronel Lamela cinco días sin parar. Nadie hubiera creído a aquel hombre de constitución débil, a aquel hombre que había pasado los mejores años de su vida aprendiendo y enseñando, arrancando a los libros sus secretos, capaz de hacer aquella vida, de vivir a caballo y casi desnudo, perseguido o persiguiendo, entre breñas y yerbazales...</p><p>¡Mas, poco tiempo había de durar caudillo tan valiente! A mediados de julio de 1869, hallándose acampado cerca de Ciego de Ávila, una pareja de exploradores cubanos trajo a su presencia, en calidad de prisionero, a un cubano, espía del gobierno español. Siendo tarde para juzgar al prisionero, dispuso que se le entregase al oficial de guardia para que lo asegurase hasta el día siguiente. Pero la fatalidad hizo que el prisionero se escapase. En conocimiento Honorato del Castillo de lo sucedido, y deduciendo lógicamente que, avisado el enemigo del corto número de su gente, acudiría a atacarlo, concibió el plan de ir en busca de refuerzos. En esta operación, llega al campamento de los comandantes cubanos Carranza y Silva, situado en Naranjo, a más de cuatro leguas de Morón. Estando junto a los referidos subalternos, fueron atacados por tropas contrarias, en número muy superior, por lo que se vieron obligados a retirarse. Un día después de este encuentro, dispuesto ya para marchar nuevamente hacia el antiguo campamento, donde era esperado, impaciente por la tardanza de Silva y Carranza que lo habían de acompañar, echa su caballo a galope por el camino que aquellos debían traer, sin permitir que sus ayudantes lo acompañaran. Trescientos metros apenas pudo andar. La tropa española, la misma que lo había batido anteriormente, se enfrentó con él y le hizo a boca de jarro una descarga. Acribillado por las balas, cae al suelo sin vida. Los españoles, ni siquiera se detuvieron a identificar al hombre que habían matado. Su gente, que no había oído la descarga, o la había creído hecha muy lejos, pasado un buen rato y viendo que no regresaba el General, salió en su busca, encontrándolo a poco, tendido en el arroyo, sin luz los ojos, rígido el cuerpo, pálida, muy pálida la frente... ¡Pobre paladín heroico! ¡No murió como debía, al frente de sus legiones. Murió solo, como un pájaro a quien sorprende el cazador astuto!</p><h3>Referencia bibliográfica</h3><p>Carbonell, Néstor. “Honorato del Castillo.” Próceres: Ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 53–59.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>

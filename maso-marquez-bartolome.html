@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bartolomé Masó Márquez | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>Bartolomé Masó Márquez</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>Bartolomé Masó Márquez</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>De Bartolomé Masó, de aquel varón puro y sencillo, ferviente y abnegado, compañero en 1868 de Céspedes, en la madrugada sublime de la Demajagua, y entero y magnánimo iniciador en Bayate de la revolución del 95; de aquel cubano augusto y sacerdotal que jamás desoyó la voz de la patria y que jamás estimó la justicia como el acomodo del mundo a sus deseos; de Bartolomé Masó, de aquella alma fuerte y sana, hecha como de agua de manantial y luz de cielo; de aquella vida, oreada y límpida, lujo y orgullo de nuestra historia; del gran desaparecido, en fin, vigía hoy y consuelo de las casas en que, aun escaseando el pan el honor es abundante, y espectro acusador de los palacios en que, sobrantes los manjares y licores, en virtud y decoro se esté a dieta, cuanto se diga en alabanza, es justo, porque por él, por su tesón y por su fe, por su voluntad inquebrantable, es que la libertad de Cuba no cayó, en plena aurora, en la sima de un nuevo Zanjón, y volvimos a ser podre y gusanos, y un montón de cenizas resplandecientes!...</p><p>En Manzanillo, la vieja ciudad que mira al mar, nació de un padre catalán y de una madre bayamesa. Recibió educación en el Convento de Santo Domingo. De joven puso sus actividades al servicio del comercio, y en sus ratos de ocio cultivaba la literatura: componía versos. En revistas y periódicos de Santiago de Cuba, Manzanillo y Bayamo aparecieron algunas de sus composiciones. En 1851, protestó valientemente, en un discurso, de la ejecución en garrote vil de Narciso López. Por este discurso, y otros actos de liberalismo, lo tuvo siempre España en observación. Cuando en 1867 comenzaron Céspedes, Aguilera y otros a conspirar, ansiosos de buscarle caminos al Derecho, Masó fue de los primeros en abrazar la causa y jurar a ella fidelidad constante. Así, cuando el 10 de octubre creyó llegado el momento, en unión de sus dos hermanos se fue al monte, desplegada la bandera de la rebeldía. Se unió a Céspedes en la Demajagua y asistió al infortunado asalto de Yara. Proclamado aquel General en Jefe del movimiento, Masó fue designado segundo jefe, cargo que se apresuró a renunciar en favor de Luis Marcano, el bravo dominicano de gloriosa recordación.</p><p>Estuvo en el ataque y toma de Bayamo y en los combates librados en Jiguaní, Báguano, Rejondón, Bermeja y otros. En todas estas acciones dio pruebas inequívocas de valor. Poco después de la muerte de Céspedes, fue electo representante a la Cámara por el Departamento oriental; y cuando la exaltación a la presidencia de Tomás Estrada Palma, este lo nombró Secretario de la Guerra. Luego, prisionero Estrada Palma, volvió a la milicia, a ocupar un puesto en el ejército. Mandando las fuerzas de Manzanillo, como general de brigada, lo sorprenden los acontecimientos del Zanjón. Él no aceptó el pacto. Al lado de Maceo, el león invencible, se mantuvo hasta que este se ausentó de la isla y vinieron al suelo todas las esperanzas.</p><p>Depuestas las armas al cabo, al extranjero fuese a llorar sus tristezas de vencido. Pero a poco regresó a la patria, al cariño de los suyos, de su familia. En la tarea de reconstruir la hacienda y la casa estaba cuando el movimiento de 1879. Complicado en el nuevo intento, fue reducido a prisión junto con los coroneles Ricardo e Ismael Céspedes. En el Morro de Santiago de Cuba guardó prisión primeramente y luego en el Castillo de Santa Catalina de Puerto Rico, y más tarde en la cárcel de Cádiz, adonde por último lo deportaron. Puesto en libertad, visita Barcelona, viaja por Francia, Inglaterra, Suiza e Italia, regresando a Cuba, a su pueblo natal, donde se dedica a trabajar, y a soñar, y a esperar la hora del honor—que a pesar de tantos infortunios, no por eso estaba cansado de servir a la patria!</p><p>Diecisiete años—la tregua fue larga—, diecisiete años después de haberse Masó desceñido las armas, vuelve, en cumplimiento de las órdenes recibidas, a echarse a la manigua enarbolando la bandera de la libertad. El 21 de febrero de 1895 otorgó testamento, y el 24, valeroso, entusiasta, abandona el hogar, y proclama en Bayate la independencia de Cuba: ¡la independencia o la muerte! Fué él quien inició la contienda que preparó Martí; el que sacó a pelear a Amador Guerra, fiero paladín derribado en pleno espigar de gloria; el que en pugna con gran parte del país y enfrente de toda España, se mantuvo irreducible. En vano pretendieron amedrentarle, en vano trataron de intimidarle, que él había jurado por última vez ya la independencia de su patria. Asume en los primeros momentos el mando de las fuerzas revolucionarias de Oriente, y días después es proclamado General en Jefe del Ejército Libertador, mando que rescinde a la llegada del General Gómez. Acompaña al divino Apóstol en su Calvario de Dos Ríos, y ve cuando los cubanos, cual nuevos griegos de una nueva Ilíada, se disputan el cadáver de aquel Patroclo estupendo, más sin ventura que el amado de Aquiles. ..</p><p>Nombrado Jefe del segundo Cuerpo de Ejército de Oriente, realiza algunas operaciones, hasta que en septiembre de 1895, la Asamblea de Jimaguayú lo elige Vicepresidente de la República en armas. Dos años más tarde fue electo Presidente en la Asamblea de la Yaya. Terminada la guerra, resigna ante la Asamblea de Santa Cruz el cargo, y se va, nuevo Cincinato, tranquila la conciencia, aunque intranquila el alma, a vivir como el más modesto ciudadano, en un rincón de su ciudad profundamente amada. Recluido en el silencio y la pobreza, en su humilde vivienda de la Jagüita, fue a sorprenderle el clamor de su pueblo ya libre: el grito de su pueblo aclamándolo presidente. Pero ironías del destino no quisieron que así fuera; no quisieron que fuera él el primer Presidente de la República cubana.</p><p>Y lo fue Estrada Palma; y Masó continuó viviendo, triste y pobre, en la Jagüita. Muchos cubanos quisieron vengar la ofensa que estimaban se le había hecho: pero él, por la patria, supo acallar insurgentes melancolías, descabezar cóleras; supo sufrir desdenes e injusticias antes que llevar a la república naciente a la guerra fratricida. ¡Pobre gran vencido! Para ti la patria no tuvo premio. Es decir, sí ha tenido: la de estar ahora, que tantos valores han venido abajo, que tantos dioses se han quedado sin Olimpo, puro y limpio, al lado de Martí, el más puro, el más bueno, el más grande...</p><p>En plena revolución, en 1896, compuso Masó la letra de un himno viril y hermoso, himno que debiera repetirse constantemente, que debería estar en todos los labios cubanos, a todas horas. De ese himno es la estrofa aquella que ahora retoza en nuestra mente pugnando por salir:</p><p>Cuba libre es la frase sonora</p><p>que resuena en los campos doquier,</p><p>Cuba libre será desde ahora,</p><p>Cuba libre por fin ha de ser...</p><p>En pleno junio, y mirando a su patria en poder de los extraños, regida por unos hombres que no eran sus hermanos, exhaló el último suspiro, dejó de latirle el corazón: su gran corazón de patriota pulcro y austero...</p><h3>Referencia bibliográfica (MLA)</h3><p>Carbonell, Néstor. “Bartolomé Masó Márquez.” Próceres: Ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 187–192.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Serafín Sánchez | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>Serafín Sánchez</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>Serafín Sánchez</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>La muerte orea la vida. El recuerdo de aquellos hombres sublimes que en 1868, primero, y luego en 1895, saltaron—como dijo Martí—del altar* de sus bodas o del festín de la fortuna al caballo de pelear, y cayeron de cara al enemigo, sin más ambición que la santa ambición de la libertad, es luz que no se apaga y hospedaje gratísimo para el alma de cuantos no se han cansado todavía de ser los aristócratas del patriotismo, los cuelliparados del puro ideal de la revolución, los imperialistas de la verdadera democracia y los demócratas y los republicanos verdaderos, sin costra ñañiguil ni cascabeles demagógicos... La muerte orea la vida. El recuerdo de un hombre como Serafín Sánchez, caballero sin tacha y sin reproche, militar y escritor, valiente y juicioso, conforta y recompensa, en estos tiempos de hombres superficiales, soberbios y hambrones, de muchedumbres de alquiler, que van por la vida como con permiso, p ensarno únicamente en la manera de enriquecerse, aunque sea a costa del honor. La muerte orea la vida. Recordando al bravo subalterno de Ignacio Agramonte en la tragedia de Jimaguayú, al heroico paladín de cien combates durante la década sangrienta, al iniciador en las Villas de la guerra chiquita, al colaborador incansable y tenaz de Martí en la organización y desarrollo del Partido Revolucionario Cubano, al Mayor General caído en 1896 en el Paso de las Damas, el corazón siente que por sus valles y sus montes corre el arroyo manso de la esperanza . . . Porque hay vidas tenebrosas, a las cuales asomarse es sentirse con náuseas. Pero hay otras que son como un pedazo de cielo azul, como una ventana que da al campo verde, como una gota de rocío al través de la cual se vieran evolucionar las estrellas e incendiarse las melenas del Sol...</p><p>En la ciudad de Sancti Spíritus, hijo de una madre virtuosa y de un padre honrado, nació Serafín Sánchez. Aprendió las primeras letras en una escuela de barrio, pasando luego a un colegio de jesuítas, donde recibió más amplia educación. Joven, con veinte años apenas, comienza a trabajar de agrimensor, ocupación que le seduce, enamorado de la vida al aire libre. Aunque mozo fuerte y rico, fue su juventud serena, reposada. Conocedor de la injusticia de que era presa su patria, el corazón le latía, alucinado por radiantes quimeras de redención. La guerra iniciada en Oriente por Céspedes, y secundada en noviembre por el Camagüey, prendió en las Villas más tarde. De los primeros en salir al monte en este territorio fue Serafín Sánchez, quien, acompañado de algunos amigos y camaradas, se incorporó a Honorato del Castillo, pulcro y valiente jefe. Luego se une al coronel Leonte Guerra, bravo entre los bravos, asistiendo a la toma de Mayajigua y al ataque de Chambas. Después de estas andanzas volvió de nuevo al lado de Honorato del Castillo, con quien estuvo hasta el día fatal, hasta la hora aciaga en que tan valioso General fue muerto en mitad de un camino, cuando iba tal vez a llevar una flor a una hermosura.</p><p>Muerto Honorato del Castillo, tomó el mando de las fuerzas espirituanas Angel del Castillo, primo hermano de aquél, uno de los más valientes campeones de la revolución cubana. A sus órdenes se bate Serafín Sánchez en las cercanías de Ciego de Avila, contra la columna del teniente coronel español Ramón Portal, inductor de la muerte de Honorato del Castillo. Fué en este encuentro donde el temerario paladín, colérico, machete en mano, se echó sobre los artilleros enemigos, y después de matarlos o herirlos, se montó a horcajadas sobre la pieza de artillería, dando gritos de victoria, mientras los contrarios se rendían a discreción o huían despavoridos como si hubieran visto combatiéndolos al mismísimo Satanás. A partir de esa memorable acción viéronse diezmadas las fuerzas cubanas por el cólera terrible. Uno tras otro vio Serafín Sánchez caer rendidos, con un ¡ay! estrangulado en la garganta, a más de cien de sus compañeros. Ante el temor de desaparecer todos heridos por la cruel epidemia, dispuso Angel del Castillo que los enfermos se quedaran en la finca Guajales, en tanto que los&#x27;demás componentes de la fuerza se diseminaban. La disposición era, por un lado, humana; por otro, cruel. ¿Cómo dejar solos, en el desamparo más absoluto, a aquellos moribundos % Por otro lado, ¿quién de los no atacados aceptaría quedarse con ellos ? El General no se atrevió a mandar. En tono de súplica preguntó si alguno se atrevía a quedarse haciendo compañía a los desdichados enfermos. A la pregunta, conmovedora, respondieron unos cuantos, quince soldados y dos oficiales. Uno de los últimos era Serafín Sánchez. Dos días permanecieron allí los abnegados acompañantes de aquella legión horrible! Dos días en que no hacían más que enterrar muertos ! ¡ Lo único que había que hacer, pues no había con qué curar. De cuantos se quedaron allí, en la finca Guajales, enfermos y no enfermos salieron con vida siete. Entre ellos, Serafín Sánchez. . . Días después de estos sucesos, se incorporó de nuevo a Angel del Castillo, asistiendo al derrumbe en la hondonada de Lázaro López, de aquel fiero campeón de la libertad. Y por salvar de la furia enemiga el cuerpo inerte del héroe legendario, expuso valientemente la vida. Sin jefe otra vez, sirvió temporalmente a las órdenes de Cristóbal Acosta, Marcos García, José Payán y Diego Dorado, el valiente andaluz, de quien fue ayudante algún tiempo. Sofocada la revolución en las Villas, marchó al Camagüey, donde -se incorporó al piayor general Ignacio Agramonte. Al frente de ochenta hombres, chinos en su mayoría, asiste a la accción de Jimaguayú, donde se eclipsó para siempre la vida de aquel hombre estupendo, legislador y soldado. Cuando, en sustitución de Agramonte, pasó al Camagüey Máximo Gómez, a las órdenes del insigne caudillo asistió a numerosos combates, entre otros a los de Palo Seco, La Sacra y Naranjo, timbres de gloria del ejército cubano. Más tarde asaltó Serafín Sánchez el fuerte San Antonio del Jíbaro, al frente de escaso número de hombres, logrando un verdadero triunfo gracias a la oportuna llegada del general Julio Sanguily. Nombrado jefe de la brigada de Sancti Spíritus, libró encuentros en las Nuevas del Jobosí, Guayo y la Campaña, lugar éste último donde se apoderó de un gran convoy.</p><p>Firmada la paz del Zanjón, depuso las armas y se fue para su pueblo natal, donde contrajo a poco matrimonio con Pepa Pina, digna compañera de su ejemplar vida. De su plácida tranquilidad lo hizo saltar, a fines del año 1879, la noticia de que de nuevo se estaba combatiendo en Oriente por la independencia. Con Roloff, Cecilio González y Emilio Núñez, echóse al monte resueltamente. Meses nada más duró aquella guerra. Vencida, salió Serafín Sánchez para los Estados Unidos, y de allí para Santo Domingo, refugio cariñoso de los cubanos proscriptos en aquellos tiempos grandes. En Santo Domingo consagróse a trabajos agrícolas. Once años permaneció en la tierra hermana de la de Cuba, al cabo de los cuales volvió a New York y de allí a Cayo Hueso. En el peñón glorioso aprendió a escoger tabaco, y así vivió, sin medrar ni ponerse a vivir de la fama y renombre que conquistara en las luchas contra la tiranía. De otros es poner de mercadería la conquistada en la lucha hermosa; de Serafín Sánchez, continuar con la austeridad de la existencia sirviendo a la patria.</p><p>Al organizarse el Partido Revolucionario Cubano bajo la égida de Martí, Serafín Sánchez se convirtió en el mejor y más constante colaborador del Apóstol. Era orador y escritor. El Yara y Patria guardan muchas páginas brillantes debidas a su pluma. Y todavía viven muchos de los que escucharon sus arengas desde la tribuna, revolucionaria. El fue el mediador entre Martí y los jefes de la guerra grande, dispersos entonces por el mundo, y algunos, descreídos y echados sobre los laureles. Su labor al lado de Martí fue verdaderamente admirable. La correspondencia que durante los tres años de propaganda revolucionaria sostuvo Serafín Sánchez, formarían algunos volúmenes.</p><p>Hombre de muy variada cultura, su prosa se leía con facilidad y su palabra era escuchada con agrado. Su obra Los héroes humildes es una colección de ensayos biográficos, en donde relata la vida gloriosa de algunos héroes que, por ser humildes, sin su devoción por la justicia hubieran quedado en la oscuridad. Su memoria era maravillosa: su mente era un archivo sin anaqueles ni estantes. Su rostro era de expresión dura; pero apenas hablaba se le veia el alma buena, más dada a la alegría que a la tristeza.</p><p>Si el plan primero forjado por Martí no hubiera fracasado en Fernandina, por la delación de un malvado, Serafín Sánchez hubiera sido de los primeros en llegar a Cuba al mando de una expedición. A él se le tenía señalado lugar preferente en el mando de los barcos contratados entonces a ese fin. A pesar del fracaso, fue la expedición Sánchez-Roloff una de las primeras que llegó a Cuba. En territorio de las Villas desembarcó en 1895. Apenas puso pie en tierra, organiza, pelea. La ola de la invasión lo encuentra en su camino y se lo lleva. Hasta Calimete llegó, regresando a las Villas, donde mandó los combates de Manaj anabo, Dos Caminos, El Faro, Alberich, Calabazas y Manaquitas-Capiró. Después de esta acción no libró más que aquella donde había de perder la vida después de distribuir y organizar la batalla. El plomo que le quitó la existencia fue piadoso, pues no le dejó, como a otros, vida para asistir a su propio velorio. Cerca del lugar mismo donde fue muerto, en Pozo Azul, se detuvo su fuerza descabezada. Allí levantaron pabellón y acostaron el cuerpo inerte del General en una hamaca, y le hicieron guardia sus oficiales y soldados, hasta que el día vino, y, tristes, llorosos, enterraron su cuerpo en tierra del potrero Las Olivas, en tanto que su alma, libre de la pesada envoltura, volaba, quizás trasponiendo el porvenir, hacia qué regiones lejanas...</p><p>Referencia MLA: Carbonell, Néstor. “Serafín Sánchez.” Próceres: Ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 259–266.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>

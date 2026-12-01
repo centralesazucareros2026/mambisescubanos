@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ignacio Agramonte y Loynaz | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>Ignacio Agramonte y Loynaz</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>Ignacio Agramonte y Loynaz</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>Nació el 23 de diciembre de 1841. — Murió el 11 de mayo de 1873.</p><p>Tenía Agramonte, como San Martín, al decir de un egregio poeta, dos blancuras: su espada y su conciencia. Era un santo por la bondad y un león por el valor. Martí lo llamó “un brillante con alma de beso”; Zambrana, “un arcángel soñado por la leyenda de oro”; Manuel Sanguily, “un romano de los heroicos tiempos de la gran República”. Nuestra historia, todavía en pañales, no lo ha mostrado hasta ahora más que para reverenciarlo y bendecirlo. Nadie sabe si tuvo errores, si pecó alguna vez, si hizo mal. Nadie sabe más sino que fue, en la República en armas, un Catón; para sus soldados, un camarada y un padre; para el enemigo, en el combate, todo fiereza; en la adversidad, todo perdón. Ignacio Agramonte fue, entre aquella pléyade de gigantes del 68, la encarnación de los más puros anhelos de democracia y de respeto a la libertad plena del hombre. Los cubanos nunca podrán olvidarlo. Mientras haya quienes opriman, tendrá contrarios; mientras haya oprimidos, tendrá hijos...</p><p>En la ciudad de Puerto Príncipe, hoy Camagüey, nació. Fue su padre persona de cultura y energía poco comunes en aquellos tiempos de esclavitud. Y su madre, una bella dama de fina distinción. En distintas escuelas de la propia ciudad natal hizo los primeros estudios. Luego, mozo ya, pasó a la Habana, donde ingresó como alumno del Salvador, famoso colegio de José de la Luz y Caballero—mentor sublime de grandes almas y grandes entendimientos. De este colegio salió para la Universidad, donde obtuvo, más tarde, el grado de licenciado en Derecho Civil y Canónico, ganando las más altas notas en los exámenes de cada una de las asignaturas. Abogado titular, regresó a Puerto Príncipe, donde a poco era como el niño mimado de la sociedad: los hombres lo respetaban; las mujeres lo amaban. En defensa de una hermosura, tuvo un duelo con un militar español, al cual hirió en el cuello. Galante y cortés, la vida hubiera dado en todo instante por su dama: ¡por una dama!</p><p>Meses antes de estallar en Yara la revolución iniciada por Céspedes, contrajo matrimonio, sin abjurar por ello de la libertad, madre santa a la que en silencio se había jurado y le había prometido el brazo fuerte, el ancho pensar, el generoso sentir. Así, cuando supo el levantamiento del caudillo bayamés, tomó sereno la resolución de secundarlo; y al mes escaso, seguido de otros jóvenes camagüeyanos, se echó al monte, a la manigua, abandonando las dulzuras del hogar, todavía oliente a azahares, y a la bella compañera, todavía con las mieles del primer beso en los labios... La patria era lo primero. El deber primero que la felicidad. Morir como un perro entre breñas y piedras, primero que vivir entre flores y luces, pero sin ciudadanía y sin bandera.</p><p>Desarmados, indisciplinados, comidos de discordias los cubanos, pocos meses después de haber estallado la revolución, parecía ésta en peligro inminente de fracasar en el Camagüey, cuando imponiéndose él, por la elocuencia de la palabra y la fe de su patriotismo, logró guiar a la mayoría por el camino del deber. Gracias a su entereza, se dio la espalda a los propósitos de sumisión propuestos por Napoleón Arango. Por su entereza, por su valor a toda prueba, no recibió la guerra, entonces, en el Departamento del Centro, puñalada de muerte. Cuando las fuerzas cubanas de Oriente proclamaron a Céspedes Jefe Supremo—Capitán General de la isla de Cuba—, Agramonte, y con él los componentes del Comité del Centro, trataron, después de decretar la abolición de la esclavitud, de convencer al caudillo de Yara de la necesidad de dar, desde sus raíces, forma y carácter republicano a los territorios insurreccionados. Pero Céspedes no accedió, por lo que, comisionado Agramonte para entrevistarse con aquél, así lo hizo, dando esto lugar a la ruptura y enemistad de ambos proceres. Los revolucionarios, más tarde, dieron en parte la razón a Agramonte. Convocada la Asamblea de Guáimaro, se reunieron representantes de todas las provincias en armas. Allí quedó aprobada la Constitución de la República, obra de Agramonte y de Zambrana, Secretarios de la Asamblea Constituyente, y luego de la primera Cámara legislativa.</p><p>Días después, constituido el Gobierno, elegido Céspedes Presidente, abandonó Agramonte su puesto de Secretario de la Cámara legislativa, para ir, nombrado Mayor General, Jefe de la División del Camagüey, a organizar militarmente aquella provincia. Fue entonces que se mostró en toda su grandeza, hombre de gran carácter, de raras cualidades: hombre enérgico, valiente, generoso, puro. Viejas rencillas y nuevas divergencias le hicieron renunciar el cargo, volviendo más tarde a él, al ver que la revolución agonizaba. Agramonte hizo un llamamiento al honor y al patriotismo de sus paisanos, y—prodigio de actividad y abnegación—levantó los espíritus caídos, fortaleció a los menguados y esparció en torno suyo la esperanza.</p><p>La suerte no le acompañó siempre: en más de una ocasión le negó ésta sus favores, como en el ataque a la torre óptica de Colón, en Pinto, desastre del que se repuso después realizando una hazaña digna de las páginas de la Ilíada. Fue ésta el rescate de su amigo y compañero Julio Sanguily, el bravo general, bello como un personaje de leyenda. Avisado Agramonte de que Sanguily había caído en poder de los españoles, siente latir el corazón con latidos desacompasados, y resplandeciente el rostro por la luz de la inmortalidad, no pregunta qué fuerzas lo llevan prisionero, ni cuántos hombres componen la suya, ni las condiciones en que estaba, sino que, enardecido, colérico, se pone en persecución del enemigo. Cuando pudo divisarlo, se vuelve a los suyos, para decirles: “El general Sanguily va prisionero en aquella columna española, y es necesario rescatarlo vivo o muerto, o perecer todos con él.” Terminado este apóstrofe, ordena, sin dar tiempo a reflexiones, que se tocara a degüello, lanzándose el primero, al frente de sus treinta y cinco compañeros, machete en alto, sobre la tropa contraria. Sanguily fue rescatado.</p><p>Muchas serían las páginas que habría que escribir para reseñar, ligeramente que fuese, las proezas de Agramonte. Luchando sin descanso, peleando casi diariamente, estuvo cerca de dos años, hasta que al fin, en los campos de Jimaguayú, cayó desplomado en el fragor de un combate. Su cadáver, como el de Martí en la revolución del 95, quedó en poder de los adversarios, y conducido a su ciudad natal, fue quemado, y sus cenizas esparcidas al viento... ¡Al viento de la inmortalidad y de la gloria!...</p><h3>Referencia bibliográfica (MLA)</h3><p>Carbonell, Néstor. “Ignacio Agramonte.” Próceres: ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 11–15.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>

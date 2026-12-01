@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vicente García González | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>Vicente García González</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>Vicente García González</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>Durante la primera guerra, la gran guerra iniciada por Carlos Manuel de Céspedes en la Demajagua, y que duró diez años, fueron muchos los cubanos que se distinguieron por su valor y patriotismo. Entre esos muchos, uno de los que más fama ganó fue Vicente García, caudillo insigne a quien sus paisanos no podrán dejar de consagrarle, en su día, tributo merecido. Erró una vez—¿quién no yerra?—llevado de sus pasiones violentas, y acaso más, si arrastrado por el desmedido amor que supo inspirar a sus secuaces. Pero por encima de todo, resplandeció en él el amor por su tierra y por la libertad—bien sin el cual la vida es un tormento. Pocos jefes pelearon más, y a pocos lo acompañó más sumisa la victoria. Su hoja de servicios como militar es una sucesión de combates. Para él la revolución no fue paseo, sino lucha y sacrificio constante. De ahí que se creyera por encima de los que no encaraban la muerte con re100 solución. Luego, en los diez años que duró la lucha, alcanzó tanto laurel, que bien cabe entre sus hojas la ponzoña de un alacrán. Luego, aunque no debiera ser así, en la vida la maldad es un contrapeso. El lado flaco de los seres superiores suele dar realce a sus virtudes extraordinarias. No se logra definitivamente la inmortalidad si no la corean la murmuración y el insulto. ¡Hay quienes no recuerdan de los grandes hombres sino sus pequeñeces!</p><p>Las Tunas, ciudad que recuerda a la antigua Troya, le sirvió de cuna. Era su padre, español, y su madre, cubana. Desde niño se mostró rebelde a toda disciplina. A la escuela apenas asiste, porque no puede soportar la superioridad del maestro. En su juventud se divierte anchamente, gustando mucho del baile y de las lidias de gallos. Rendido de amor por una hermosa, contrae matrimonio, funda un hogar. En la Masonería se hace notable, logrando alcanzar en ella el grado máximo. Desde temprano adquiere buena reputación de hombre honrado y demócrata. En empleos honoríficos que desempeñó en el Consistorio de las Tunas, supo dar muestras de capacidad y de amor a su pueblo y a sus paisanos. Designado por innumerables padres, padrino de sus hijos, era como familiar de todo el mundo. En muchas leguas a la redonda no había casa donde su presencia no fuera saludada con marcadas muestras de regocijo…</p><p>Con Rubalcaba entró a formar parte en el PRÓCERES grupo de los conspiradores, de acuerdo con Céspedes y con Aguilera. Cuando llegó la hora de elegir sitio para la reunión de orientales y camagüeyanos, él fue quien designó el lugar en que debían celebrarse las reuniones. Concurrió a las efectuadas en el Rompe, Muñoz, San Agustín y Mijial. Así, en octubre de 1868, apenas llega a sus oídos la noticia de que Céspedes se ha echado al monte al grito redentor de Cuba libre, avisa a sus amigos, congrega a sus parciales, y seguido de unos cuatrocientos hombres acampa en la finca Hormiguero, situada en los alrededores de las Tunas. “Cuida bien de nuestros hijos”, le dice a su mujer, abrazándola, al abandonar la casa. A los dos días de haberse pronunciado, ataca a su pueblo, aunque sin resultado satisfactorio. En abril de 1869 sostiene en el Guamal y en Becerra fuego con dos columnas españolas haciéndoles prisioneros y numerosas bajas. Estas acciones fueron sus primeros triunfos. En las Estaciones del Naranjo logra sucesivamente otra gran victoria; luego pelea en el paso del río San José, Parada, San Francisco, Becerra, lugar, éste último, donde se apodera de un valiosísimo convoy.</p><p>Por estas acciones, de magníficos resultados para la revolución, comienza su nombre a ganar prestigio entre los suyos y a despertar terror entre los contrarios. No descansa: a una emboscada sucede el asalto a un caserío o la captura de un convoy. No pierde oportunidades, vive acechándolas, a caballo y con la mano en el hie102 rro. Cuando al frente de su tropa entablaba combate, no se le veía en la mirada el miedo a la derrota, sino la seguridad del triunfo. A las órdenes de Manuel de Quesada, General en Jefe del Ejército Libertador en los primeros tiempos de la contienda, toma parte en el ataque a las Tunas el 16 de agosto de 1869, ataque que, pudiendo haber sido una victoria para las armas cubanas, fue un verdadero desastre.</p><p>En 1871, hallándose acampado en Santa Rita, tiene noticias de que el enemigo viene a sorprenderlo. Fiero a la vez que sereno, arenga a su fuerza, que lo idolatraba, para que se apreste a la defensa. En este encuentro hizo al enemigo ciento doce bajas. Un mes después, tres columnas en combinación, la de Morales de los Ríos, Weyler y Fajardo, deciden hacerlo desalojar su célebre campamento de Santa Rita, lo que no consiguieron. Otra de sus más afortunadas acciones fue la toma del fuerte de la Zanja, del cual se apoderó con astucia y valor, sin perder un solo hombre. Fué entonces que el Gobierno de la República, alentado por el General Máximo Gómez, quiso llevar la guerra al territorio villareño, propósito al cual se opuso, negando el concurso de sus hombres. No creía él prudente invadir las Villas si no se contaba con fuerzas suficientes. Eso, y su marcado regionalismo, y el de sus subalternos, trajo su primer rozamiento con el Gobierno.</p><p>Llevada a cabo la invasión de las Villas, las fuerzas españolas se reconcentran en aquella PRÓCERES provincia con el fin de que cada paso que diera allí la revolución costara sangre. Y como, a pesar de esto, continuaba avanzando, las fuerzas cubanas se sentían debilitadas por momentos, lo que hizo necesario acudir a Oriente y Camagüey en demanda de refuerzos. Con este motivo se levantaron protestas y comenzaron las presentaciones al enemigo. La situación se hizo crítica para la revolución. El Gobierno quería a toda costa mandar el auxilio que pedían los esforzados invasores. El Presidente en persona, Salvador Cisneros Betancourt, fue a visitar a Vicente García a las Tunas, deseoso de acallar recelos y conseguir su cooperación. Pero Vicente García, después de recibir muy fríamente a Salvador Cisneros, se retira a Las Lagunas de Varona, sitio donde ya se encontraban reunidas las tropas de Holguín, Bayamo y Tunas, todas las cuales se negaban a pasar a las Villas. Este hecho es el que en la historia de la revolución de 1868 es conocido por el motín de Las Lagunas de Varona. Su proceder en tan triste ocasión mereció entonces la desaprobación del Gobierno y de casi todos los jefes.</p><p>Hecho de tanta trascendencia trajo como secuela la dimisión de Salvador Cisneros, y otros acontecimientos. Pero no por eso dejó Vicente García descansar al enemigo. El león no sabe de reposo; ora machetea una guerrilla, ora sorprende una columna en la Minas, haciéndole cuarenta muertos y apoderándose del cargamento que viene custodiando, ora destroza otra 104 a campo descubierto, en el paso del río Hicotea, ora se cubre de gloria, después de muchas horas sin comer, apoderándose de un gran convoy cerca de Punta Gorda. Asalta y toma a Cauto del Embarcadero, a los poblados de Uñas y Velasco, y por último a Victoria de las Tunas, su ciudad amada, la que, después de ordenar su abandono, redujo a cenizas entre vítores y aclamaciones.</p><p>Siendo Presidente de la República Tomás Estrada Palma, toma Vicente García a Puerto Padre. Nombrado luego jefe de las fuerzas de las Villas, las cuales estaban en plena desbandada, duda, receloso, si debe marchar a hacerse cargo del puesto que se le ha señalado, y al fin decide no marchar y volver a su territorio de las Tunas, donde, en protesta de la orden de avance, había varias fuerzas movidas por agitadores revoltosos. Cuando Estrada Palma cae prisionero, es nombrado García Presidente y Jefe del Ejército. Pero la revolución estaba ya vencida, más que por el poder del enemigo, por la desmoralización en sí misma y en sus principales caudillos. Cuando el convenio del Zanjón, Vicente García no se rindió, sumándose a los que en Baraguá, con Maceo, protestaban, valerosos y decididos, de la aceptación del pacto. Acaso los últimos encuentros que por la libertad se libraron entonces, los libró él. Y cuando, alejado Maceo de la isla, se vio solo con un puñado de valientes, acepta salir para el extranjero, mediante una capitulación honrosa. A Caracas, capital de Venezuela, fue a establecerse, a ganarPRÓCERES se la vida. Allí, oscurecido, pero sereno, con la serenidad de quien ha sabido cumplir con su deber, dejó de existir. Cuentan que a poco de haberle dejado de latir el corazón se le puso el cuerpo negro como el de un moro. Hoy sus restos reposan en el cementerio de la misma ciudad que le vio nacer y que le vio ¡ay! ganar la gloria a fuerza de heroísmos y sacrificios sin cuento…</p><h3>Referencia bibliográfica (MLA)</h3><p>Carbonell, Néstor. “Vicente García y González.” Próceres: Ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 99–105.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pedro Figueredo | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>Pedro Figueredo</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>Pedro Figueredo</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>Otros cubanos habrán logrado más renombre, pero ninguno entró, ni vive en el alma de su pueblo, como Pedro Figueredo, el autor del himno nacional, de esa música que solemnizó los primeros días de libertad en Cuba; que acompañó luego a los vencidos proscriptos en su melancólica peregrinación por tierras extrañas y les templó el alma en la espera forzosa del intento nuevo; que volvió a escucharse en el barco expedicionario y en el manigual rebelde durante la última guerra emancipadora, y, al fin, triunfante; que escuchamos ahora a cada momento, despertando en la memoria el recuerdo de aquellos días gloriosos en que los bayameses quemaron sus casas y se marcharon—mujeres, niños y hombres—a vivir al monte, a la montaña, bajo la luz del sol y bajo la clara serenidad de las estrellas... Durante la lucha iniciada en 1868, no hubo arenga comparable a las notas del Himno de Bayamo; durante la propaganda revolucionaria en las emigraciones, no hubo discurso como el Himno de Bayamo; y en los días mismos que vivimos, días brumosos en que suele la República bambolearse sacudida por vientos de tempestad o mordida en sus entrañas por venenosos y hambrientos perros, ¡qué limpia el aire, y aligera las almas, y enciende en la mente luces de ideal, como las notas del Himno de Bayamo? ¡Ah, Pedro Figueredo! La música y la letra que compusiste, para llamar a tus hermanos al honor, a arremeter contra los apoltronados dueños de tu tierra, es lo único que conforta en ocasiones el corazón atribulado, viendo desde oscuridad indecisa a los que, en contradicción con lo que dijiste, viven de la patria, y la ultrajan y la matan! La patria no es lo que creen ahora muchos; la hacienda próspera y la zafra enorme; no; la patria es la patria...</p><p>En Bayamo, cuna de tantos grandes, nació Pedro Figueredo. Allí mismo hizo los primeros estudios, pasando luego a La Habana, donde ingresó en el colegio Carraguao. En este importante plantel de educación estuvo hasta recibirse de bachiller, pasando más tarde a la Universidad como alumno de la escuela de Derecho. De abogado se recibió en Barcelona. Ya con su título, viajó por Francia y otros países de Europa, regresando al cabo a su pueblo natal, hogar de sus mayores. En Bayamo contrajo matrimonio, yendo, con su esposa, a residir a una bella finca, situada en las cercanías. No se fue al monte, huyendo del trato social: se fue al monte, dispuesto a no ejercer su profesión, para evitar el contacto con el Gobierno, y el verse envuelto en los revoliscos y cabildeos de los tribunales de justicia, siempre complicados, y en la colonia, verdaderos escenarios de piruetas y comiquerías, en ocasiones trágicas. Su alma era de artista. Amaba la literatura y la música. Era escritor, y hacía versos. Enamorado de la libertad, apasionado por ella, soñaba con alcanzarla para su patria. Al ingenio Mangas, propiedad de su padre, va, y prohíbe a los mayorales el uso del fuete contra los pobres negros, consiguiendo para estos mejores dormitorios, alimentos y trato.</p><p>En 1851, el sacrificio de Narciso López y de Joaquín Agüero remacharon en su corazón el sentimiento de la patria y la necesidad de conquistarle asiento digno entre los pueblos libres del mundo. Tres años después de aquellos sucesos de Pinar del Río y Camagüey, tratado como sospechoso, determinó irse a vivir a La Habana, donde fundó un periódico diario—“El Correo de la Tarde”—. A los tres años regresó a Bayamo.</p><p>Por esta época, nombrado Alcalde Mayor de Bayamo un hombre sin condiciones, inepto en demasía, Pedro Figueredo lo denunció ante el Gobierno superior. Este acto de civismo le valió el embargo de sus bienes y más de un año de prisión. Los amos no toleran la censura de sus esclavos. El esclavo debe solo obedecer; servir de encubridor o cómplice de su propia infamia. De la prisión salió más resuelto para la lucha por la libertad. En 1866 comienza en Oriente la conspiración a tomar cuerpo. El aire se caldeaba, el patriotismo cundía, los pechos eran fortalezas. Su casa se hizo centro de las reuniones preliminares. En ella se tomó el acuerdo de constituir el Comité revolucionario. Constituido este Comité, se acordó extender por toda la isla la idea regeneradora. Con ese objeto se reparten por distintas ciudades varios comisionados. A Figueredo le toca venir a La Habana, de donde sale triste, disgustado, debido a que la Junta revolucionaria de la capital no quiso aceptar el plan de los de Oriente. Ya desde mediados del año 1868, el incendio revolucionario parecía estallar de un momento a otro. El 10 de octubre, avisado Pedro Figueredo del pronunciamiento de Carlos Manuel de Céspedes, reúne en su casa a Aguilera y a otros, comunicándose las noticias. Aunque estimando prematuro el movimiento, resuelven todos apoyarlo entusiastas. Hallándose Figueredo en Jiguaní, recibe un parte de Céspedes notificándole que se encontraba en Barranca, lugar en que quería entrevistarlo para convenir la forma en que se llevaría a cabo el ataque a Bayamo. Puestos de acuerdo todos los jefes, el día 17 de octubre, Figueredo llama por la noche a su esposa, y pensando en que pueda en el combate perder la vida, le hace recomendaciones referentes a sus hijos. El 17, rodean los cubanos la ciudad de Bayamo. Los españoles, en número de seiscientos, atrincherados en el cuartel y la cárcel, esperan ojo avizor y arma al brazo. Ya el sol en alto, se generaliza el combate dentro de la población. Los vivas y los mueras se suceden. Allí estuvo Pedro Figueredo, jinete sobre su caballo Pajarito, al frente de su fuerza. Cuerpo a cuerpo se baten cubanos y españoles, hasta que el 20 por la mañana un oficial español, en nombre del Gobernador Udaeta, pide armisticio bajo promesa de formular más tarde las bases de la capitulación. Ante esta demanda cesa el fuego. A la mañana siguiente, día 21 de octubre de 1868, firmóse aquella. Entre el júbilo creciente, entre vítores y aclamaciones delirantes, fue que apareció Pedro Figueredo, y al escuchar la música de su himno inmortal, compuesto con anterioridad, cruza la pierna sobre la cabeza del caballo, y escribe la letra valiente que dice:</p><p>Al combate corred, bayameses,</p><p>que la patria os contempla orgullosa;</p><p>no temáis una muerte gloriosa,</p><p>que morir por la patria es vivir.</p><p>En cadenas vivir, es vivir</p><p>en oprobio y afrenta sumido;</p><p>del clarín escuchad el sonido:</p><p>¡a las armas, valientes, corred...!</p><p>La cuartilla de papel en que escribió estas cuartetas pasó de mano en mano, y a poco, el pueblo todo recorría la ciudad cantando el himno nacido al calor del primer triunfo de los libertadores.</p><p>En Bayamo libre permanecieron los cubanos, hasta que el 11 de enero de 1869, avisados de que el general español Valmaseda, venía a atacarlos al frente de numeroso contingente, decidieron marcharse, no sin antes prender fuego a las casas. Cuando Valmaseda llegó a Bayamo, era este una pira. Junto con los libertadores, también lo habían abandonado las familias cubanas.</p><p>Cuando el 10 de abril se constituyó la República, Figueredo fue nombrado Subsecretario de la Guerra, cargo que desempeñó hasta el 12 de agosto de 1870 en que cayó prisionero en la finca Santa Rosa, de la jurisdicción de las Tunas. Capturado, fue conducido a bordo del cañonero Alerta a Manzanillo, y de allí a Santiago de Cuba, en el Astuto. Apenas llegó a esta ciudad, fue juzgado y condenado a muerte. El día 16 de agosto, notificado ya de la sentencia, le escribió a su mujer una carta viril y tierna, prueba magnífica de su entereza. El 17, muy de mañana, es conducido sobre un asno hasta el lugar de la ejecución. Allí se arrodilla y espera, de frente y sereno, la inhumana lluvia de plomo.</p><p>¿Murió Figueredo allí? No. ¡Que morir por la patria, es vivir!</p><h3>Referencia bibliográfica (MLA)</h3><p>Carbonell, Néstor. “Pedro Figueredo.” Próceres: Ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 85–90.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>

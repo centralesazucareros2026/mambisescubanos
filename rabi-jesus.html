@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jesús Rabí | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>Jesús Rabí</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>Jesús Rabí</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>Parecía un indio: los ojos vivaces, el cabello rebelde, la piel tersa, el corazón, ora con serenidades de montaña, ora con sacudimientos de torrente. En la pelea era un león por el empuje, y también por la nobleza. Nadie lo recuerda, ni en la guerra ni en la paz, buscando asiento mejor a su persona, ambicionando ésta o aquella anchura o prominencia. El no supo de intrigas ni de empellones por el plato de la fama ni por interés mezquino. Sencillo y bueno, veía la misma gloria como fruto natural, que se da al que la cuida y no al que quiere venir con ella desde las raíces. Su vida, como la de Maceo, es un hermoso ejemplo de lo que pueden el valor y la inteligencia, aunque no se hayan nutrido con los poemas épicos en que los héroes parecen dioses. Cuba puede sentirse orgullosa de haber dado hijos como Rabí, todo amor y patriotismo y también hijos malvados, hombres que son todo una moneda falsa, o una llaga, porque estos hacen resaltar más el mérito y las virtudes de los buenos...</p><p>Jesús Sabon se llamaba su padre, dominicano que cuando Santo Domingo dejó de pertenecer a España, vino a Cuba. Establecido en Jiguaní, floreciente pueblo oriental, cuentan que —sin que sepamos la causa—comenzaron a llamarlo Rabí, y por Rabí lo conocía todo el mundo, y hasta él mismo se dio en firmar en vez de Jesús Sabon Jesús Rabí. Con este nombre contrajo matrimonio con una joven bayamesa. De ese matrimonio nació en Jiguaní el que había de ser luego una de las más gloriosas figuras representativas de la patria cubana. De niño no supo de letras. De joven supo de pocas: su escuela era el trabajo; sus libros, el arado y el machete; sus condiscípulos, las bestias: el toro y el caballo. Pero la falta de cultura no le ahogó en el corazón el amor santo a la libertad. De ahí que, cuando el 20 de octubre de 1868, diez días después del grito de Céspedes en Yara, pasó por su casa llamando al honor Calixto García, al frente de un grupo de bravos, Rabí se le incorporó, radiante de júbilo, resuelto y sencillo. Sargento lo hizo Calixto García a los pocos días. Y cuando terminó aquella década sangrienta y gloriosa, al rendir, al cabo de diez larguísimos años, las armas, lucía, junto con dos cicatrices, las estrellas de teniente coronel del Ejército Libertador.</p><p>Muchas fueron sus proezas en la guerra grande: peleó a las órdenes de Luis Figueredo, Donato Mármol, Calixto García, Antonio Maceo y Vicente García. Al lado de éste último combatió en el asalto a las Tunas. Fué ésa una de las más importantes jornadas de la revolución iniciada en Yara. Y en ella Rabí fue uno de los que más combatieron y que mejores servicios prestaron. Luego, cuando la guerra chiquita, se alzó de nuevo empuñando las armas contra el Gobierno español, hasta que, solas y sin armas, capitularon las pocas fuerzas de Oriente. Triste, volvió a Baire, donde dedicóse a labrar el campo, a roturar la tierra y a echar en ella las simientes generosas. Trabajando sin descanso, pero con la tranquilidad del hombre honrado, se mantuvo, esperando la hora de renovar el juramento de ser libre, de firmar con sangre la necesidad de no continuar siendo esclavo.</p><p>En compañía de un hermano y de varios camaradas, se subleva el 25 de febrero de 1895, en Las Yeguas, entrada de Los Nfegros, luego finca Los Laureles, de su propiedad. Su primera operación de guerra fue atacar a Jiguaní, su pueblo. Entabla combate en La Gloria, Chapala, Cruz Alta, Calabazar y Cacao, combates que culminaron en victorias para él y los suyos. Más tarde se reúne con Martí y Gómez y Maceo en Maj aguabo, término municipal de San Luis. Atendiendo a su valor y pericia se le confiere el grado de brigadier. Toma, con sus fuerzas, parte activísima en las brillantes acciones del Jobito, Guantánamo, Cotorrico y Barriadera. Se bate con fiereza en Peralejo, gloriosa batalla en la que el gran Capitán mambí, en contra del general en Jefe español, Martínez de Campos, se ciñó los laureles de colosal victoria.</p><p>Se separa de Maceo para poner sitio y tomar a Baire. Por este tiempo es ascendido a general de división. Vuelve a reunirse con Maceo y lo ayuda a formar el ejército invasor. Cuatrocientos hombres, armados todos de Rémington—armamentos quitados al enemigo—, le entrega en el campamento de Corral Nuevo. Be ahí vuelve a la jurisdicción de Bayamo y Manzanillo, donde, en compañía de Masó, organiza numeroso contingente, que pone también a las órdenes de Maceo en el Lavado, campamento donde se abrazan por última vez el caudillo sin par derribado en Punta Brava y el noble y bravo soldado, caído en plena paz, acariciado por las auras de la popularidad y desamor. Fueron en vano sus deseos, sus ansias por formar parte de la columna invasora. Pero a sus súplicas contestaba Maceo:—General Rabí, el nombre de usted hace falta en Oriente.</p><p>Con el calor del abrazo último del Jefe invasor, regresa a Jiguaní al frente de una reducida fuerza, un centenar apenas de hombres mal armados. Pero su presencia en esa zona se lúzo al momento sentir, logrando el copo total de la guerrilla de San Luis, en Palo Picado. Con esta victoria ruidosa se hizo de armas y municiones, con las que imprimió a las operaciones gran actividad en los términos de Jiguaní, Bayamo y Manzanillo. En abril de 1896, y en la acción librada, por segunda vez, en el Cacao, es herido de bala sobre el omóplato izquierdo. Por esta acción fue ascendido a mayor general y designado para el mando del Segundo Cuerpo de Ejército. En el desempeño de este alto cargo se mantuvo hasta la terminación de la guerra; hasta que en las lomas de San Juan se dispararon los cañonazos que pregonaban la terminación de la soberanía de España en América.</p><p>Firmada la paz, aunque acaso no como él la había soñado, fijó su hogar en Baire donde, al amparo de sus hijos, vivió tranquilo. Un año después de terminada la lucha, el general Leonardo Woord, Gobernador militar de Cuba durante la primera intervención, lo llama a la Habana y le ofrece algo que hubiera dado fin a su penuria. Pero Rabí rechaza la oferta. ¿No había él expuesto su vida una y mil veces por la libertad de Cuba frente a las balas y había salido vivo? Pues la miseria no mata—dijo—y se quedó con los suyos en pobreza constante.</p><p>Constituida la República, fue partidario de Tomás Estrada Palma, y meses después de haber tomado éste posesión de la primera magistratura del país, vino a verlo. El pueblo de la Habana lo recibió cariñosamente.       Después, cuando la revolución de agosto, salió a combatir en defensa del Gobierno de Don Tomás. ¡ El corazón lo arrastraba! También lo arrastró más tarde a defender al Gobierno del general José Miguel Gómez contra los insensatos que levantaron en Oriente la bandera racista. Rabí perteneció al Partido Conservador y fue decidido partidario de la candidatura del general Menocal para la Presidencia de la República.</p><p>Referencia MLA: Carbonell, Néstor. “Jesús Rabí.” Próceres: Ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 245–250.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>

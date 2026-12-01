@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Guillermo Moncada | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>Guillermo Moncada</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>Guillermo Moncada</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>Por el color no son grandes los hombres, sino por sus virtudes. Blancos hay que viven como entre tinieblas, y negros para quienes la vida es un rayo de sol, o un copo de nieve. Negro era Guillermo Moncada—el bravo y recio Guillermón—, y nadie que no sea un pedante barbilindo o un Narciso danzarín, si piensa en él, le ve la piel oscura y el pelo rizoso y áspero, y los labios gruesos y abultados, y no el alma heroica, impetuosa y soberbia, de quien sólo quería la existencia por el placer de honrarla y engrandecerla ... Muchos defensores puros, abnegados, valientes, tuvo Cuba en sus guerras por la libertad e independencia. Entre los más puros y más abnegados y más valientes, está el que, de humilde cuna, de lo más feo del universo— de la esclavitud—supo alzarse hasta donde ya no lo hubiera sido posible—ni aun queriendo— sacudirse la luz y volver a ser pequeño...</p><p>En Oriente, en Santiago de Cuba, nació. ¿Sus padres? Del montón anónimo. De niño aprendió a leer y a escribir. De mozo, se hizo carpintero, oficio con el que supo ganarse el pan que comía. Por su estatura, casi gigantesca, sus amigos le llamaron Guillermón, sobrenombre que fue luego—como afirma Regino Boti—“nuncio de terror y augurio de pánico entre las fuerzas integristas que representaron en Cuba la colonia y la tiranía”. Conocedor de la conspiración de Céspedes y Aguilera, estuvo, arma al brazo, esperando la hora. Así, cuando el 10 de octubre de 1868 estalló al fin la cólera de los cubanos, él, seguido de unos cuantos, se echó al monte, resuelto e intrépido. A las órdenes del comandante Antonio Velázquez entra en fuego por vez primera, mereciendo por su valor el primer grado en la milicia rebelde.</p><p>A poco, y después de otros combates, logra su ascenso a capitán. Y es entonces que comienza su figura a tomar relieve, su personalidad a destacarse entre la pléyade de los libertadores. Cuando, en sustitución de Donato Mármol, fue nombrado Máximo Gómez Jefe del Departamento oriental, y quiso conocer personalmente a todos los jefes de fuerzas que habían de operar a sus órdenes, cuentan que el coronel Policarpo Pineda, al llevarse a cabo la revista de las suyas, se adelantó, y señalando a Guillermo, dijo:—General Gómez, le presento a mi primer capitán, porque es bueno y se puede tener confianza en él.</p><p>Cuando el General Gómez, efectuada esta revista, concibe el propósito de atacar el poblado de Ti-Arriba, le confía la vanguardia de la columna en marcha. Apenas habían adelantado algunos tramos, se divisa al enemigo. El general Gómez le ordena que rompa el fuego y avance. Como si llevara dos espuelas clavadas al espíritu, arremete Moncada a la tropa española, la cual, sorprendida, se desmoraliza y huye precipitadamente. En este encuentro fue herido en el pecho, por lo que se vio en la necesidad de aceptar su baja y atender a su curación. Largos días se vio lejos del somatén de los combates, al cabo de los cuales volvió a unirse al general Gómez, dispuesto a conquistar nuevos lauros. Herido grave el coronel Pineda, es nombrado Guillermón comandante y jefe de la tropa que aquel mandaba. Como al hacerse cargo de las fuerzas de Pineda se le ordenó tratara de evitar los abusos que venía cometiendo en la jurisdicción de Guantánamo el desdichado cubano Miguel Pérez y Céspedes, que al frente de su guerrilla asolaba los cafetales cuyos dueños eran adictos a la causa de la libertad, y los custodiaba y defendía cuando eran sus dueños amantes de la colonia, Guillermón—como un héroe de novela—sintió que el corazón le latía con más rapidez tan pronto supo la designación que de él se había hecho, pues tenía ansias de entablar combate: de vencer al famoso guerrillero! Fué su primer encuentro con este, después de cruzarse carteles de desafío. Sí, Guillermón, en marcha por un camino, encontró un papel en el que se leía: “A Guillermo Moncada, en donde se encuentre.—Mambí: No está lejos el día en que pueda, sobre el campo de la lucha, bañado por tu sangre, izar la bandera española sobre las trizas de la bandera cubana.—Miguel Pérez y Céspedes ” Al dorso del mismo papel, dicen que Guillermón escribió y dejó caer luego en el mismo sitio: “A Miguel Pérez y Céspedes, en donde se hallare.—Enemigo: Por dicha mía se aproxima la hora en que mediremos nuestras armas. No me jacto de nada; pero te prometo que mi brazo de negro y mi corazón de cubano tienen fe en la victoria. Y siento que un hermano extraviado me brinde la oportunidad de quitar el filo a mi machete. Mas, porque Cuba sea libre, hasta el mismo mal es bien.—Guillermón”</p><p>En la zona ocupada por los cafetales de Guantánamo se encontraron, al fin, Moncada y Pérez. El jefe español atacó al cubano. En los primeros momentos, la victoria hubiérase creído de parte de aquel. Pero el cubano, después de cinco horas de rudo batallar, ordena una carga al machete, entrando él el primero, dando voces de aliento, por entre las huestes contrarias, despedazándolas. En la lucha, cuerpo a cuerpo, cayó Miguel Pérez y Céspedes. Con el parte del combate, rendido al general Gómez, le envió Guillermón las insignias militares del terrible jefe de las escuadras de Guantánamo. Por su comportamiento en esta acción fue ascendido a Teniente Coronel.</p><p>Después de alcanzada esta victoria, continuó peleando con más ardor si cabe. En la Indiana toma participación, y más tarde en el encuentro que contra una columna al mando del general español Palanca tuvieron los cubanos, acaudillados por Gómez. En esta función de guerra, Moncada cargó nuevamente al machete, haciendo una carnicería. Pero al terminar la faena, sus compañeros tuvieron que levantar en brazos el cuerpo robusto de su amado Áyax, herido en un muslo por el plomo del adversario ... Antes de los dos meses ya se encontraba de nuevo en disposición de arremeter, al frente de los suyos. Moncada, después de esa su segunda herida, tomó parte en las acciones de Báguano, Samá, Los Palos, El Capeyal, Holguín, Las Cabezadas de Báguano y El Zarzal, combate este donde el propio Guillermón, en lance personal, le arrancó la vida al Teniente Coronel español Sostrada. Hecho tan singular le valió las estrellas de coronel.</p><p>Luego, y después de combatir en Santa María de Holguín, pasa al Camagüey, donde toma parte en la acción de El Naranjo, una de las más gloriosas de nuestras guerras de independencia. En El Naranjo es nuevamente herido, lo que le priva de hallarse más tarde en la batalla de Las Guásimas, estupenda victoria lograda por las huestes del ejército libertador: ¡inmarcesible laurel sobre la espada del cien ve- ces glorioso caudillo Máximo Gómez...! A curarse pasó Guillermón a la jurisdicción oriental. Apenas se siente bueno, incorpórase a las fuerzas de Antonio Maceo, entonces Jefe de aquella División. Al lado del Capitán sin émulo, estuvo hasta que, después de la protesta de Baraguá, aquel marchó al extranjero. Y cuando, disuelto el Gobierno de la República, y sin fe los militares, llegó la hora de la disolución, Moncada, como quien ha cumplido todo su deber, firma la adhesión al Convenio, y se retira, triste, pero acaso rumiando esperanzas, a su hogar abandonado...</p><p>Vino después la guerra chiquita, la revolución del 79, y Moncada, fiel a su juramento, volvió a la lucha. En unión de José Maceo y Quintín Banderas abandona la ciudad de Santiago de Cuba. A los pocos días sostiene un encuentro con las tropas españolas en Mayarí y el Macío...</p><p>Pero reducidos a poco los cubanos, tuvieron nuevamente que entablar negociaciones con los españoles. Pero las negociaciones entabladas entonces fueron más dolorosas y más inicuas que las anteriores. Los bravos jefes de esa nueva intentona fueron, unos muertos calladamente y otros enviados a los presidios de África. A España fue trasladado Guillermón junto con el general Calixto García, el de la frente gloriosa...</p><p>Al abandonar el presidio volvió a Cuba, a su Oriente. Allí supo de la creación del Partido Revolucionario Cubano, la obra de Martí, y se puso a conspirar en espera de la hora en que ha- bía nuevamente de tomar el camino de la manigua. Dos días antes del 24 de febrero de 1895, Guillermón, con conocimiento de la orden de levantamiento, se echó al monte en compañía del pulcro Rafael Portuondo Tamayo, joven de lo más distinguido de Santiago de Cuba, después general de la revolución. Al monte se fue Guillermón, pero no era ya el Hércules invencible de la guerra grande. Comido por la tisis, había salido poco menos que moribundo, porque no concebía que los cubanos estuvieran peleando por su libertad y él no fuera de ellos. Un mes y medio escaso duró aquella existencia preciosa bajo la enseña de la rebeldía. No pudo el pobre ni siquiera saber que no dejaba la revolución en mal estado. ¡Acaso si la visión última que tuvo fue la de la patria, sujeta por nuevas y más recias cadenas...</p><h3>Referencia bibliográfica (MLA)</h3><p>Carbonell, Néstor. “Guillermo Moncada.” Próceres: Ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 195–201.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>

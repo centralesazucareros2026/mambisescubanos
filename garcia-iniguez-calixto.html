@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Calixto García Íñiguez | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>Calixto García Íñiguez</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>Calixto García Íñiguez</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>Nació el 4 de agosto de 1838.—Murió el 11 de diciembre de 1898.</p><p>¡Cuba tiene muchos hijos a quienes glorificar, bendecir y pasear constantemente por los valles del recuerdo! Uno de los que más se lo merecen, uno de los que más se puede presentar como ejemplo digno de emulación, es Calixto García Íñiguez, el glorioso y tenaz batallador, el bravo general que echó canas peleando por el honor de su país y murió, al fin, en plena paz, como si de la salud solo hubiera querido disfrutar mientras durara la vergüenza patria. Y sin embargo, vivo Calixto García, cuántos días tremendos, de cólera y de tristeza, acaso le hubiera evitado a Cuba. Porque, vivo él—muerto Martí—, hubiera sido el primer Presidente de Cuba. Y con él de presidente, de pensar es que ni el sol de la República se hubiera extinguido un momento, ni su bandera se hubiera visto plegada bajo la salpicadura de la propia sangre de sus defensores...</p><p>En Holguín vino a la vida, y en Holguín ad- quirió los primeros conocimientos. Niño aún, fue en Bayamo empleado de una tienda de ropa, y luego en Trinidad. Hombre ya, y con intereses grandes que administrar, lo halló en Jiguaní el terremoto revolucionario iniciado por Carlos Manuel de Céspedes. Unido a Donato Mármol y a otros próceres, se echó al campo a luchar, frenético de patriótico entusiasmo. Nacido para mandar, para encabezar, a poco era general y mandaba fuerzas superiores. Cuando la deposición de Máximo Gómez de Jefe del Departamento Oriental, lo sustituyó él, siendo entonces que realizó sus más notables hechos de armas. Fué entonces que atacó a Manzanillo, Guisa, Holguín, y que libró reñidos combates en Cupe- yal, Zarzal y Santa María, y tomó a Auras, gloriosa jornada, una de las más gloriosas de la epopeya.</p><p>A los seis años de rudo y constante batallar, el 5 de octubre de 1874, hallándose con solo veinte hombres en San Antonio del Bagá, fue sorprendido por una columna enemiga. En tales circunstancias, sereno, valiente, se apresta a la defensa, hasta que, ya aniquilada su gente, temeroso de caer prisionero, se dispara un tiro de revólver por debajo de la barba, tiro que por fortuna no logró apagar aquella vida meri- tísima que tan útil fue más tarde, en las nuevas contiendas por nuestras libertades. Los españoles lo curaron y lo mandaron preso a los castillos de Valencia, en España, donde permaneció hasta que se firmó en Zanjón el pacto desventurado.</p><p>De España, cuando lo dejaron en libertad, sale para New York, donde organiza y se pone al frente de un nuevo movimiento revolucionario, sin detenerse a pensar en las dificultades y peligros del momento. Allí organizó Calixto García, una expedición de amigos y compañeros leales, y con ella se echó al mar, y a poco pisó tierra cubana enarbolando la bandera de la santa rebeldía. Pero el país no respondió: estaba cansado, triste, sin fe. Acongojado, perseguido, ve desaparecer uno a uno sus camaradas, hasta que, solo y sin recursos de guerra, plega su estandarte y vuelve a España, a sufrir prisiones primero, y luego a luchar con la miseria y a sentir la nostalgia infinita de su tierra. Como empleado del Banco de Castilla y profesor de idiomas, sostuvo a su familia, y encontró medios de educar a sus hijos.</p><p>La revolución del 95, obra del dulce y bueno de Martí, lo sorprendió recluido en los fríos de Madrid. Apenas supo que de nuevo se peleaba en Cuba por la redención, vuela a París, y de allí a los Estados Unidos, donde se pone a disposición de la Delegación del Partido Revolucionario. Aceptados sus servicios, se embarca al mando de un grupo de abnegados patriotas. Pero, descubierto por las autoridades americanas, es preso y conducido a New York. Puesto a poco en libertad, vuelve a embarcarse, y entonces naufraga, horas después de haber Próceres 7 abandonado las playas americanas. Aquel suceso pudiera servir de ejemplo; pudiera, mejor que ningún otro, pregonar el cariño que el general Calixto García supo inspirar a los que le rodeaban, pues no hubo durante el desastre ni cobardías ni atropellos, sino que, imponiéndose él, todo fue orden, abnegación, cortesía. “Por Cuba se muere lo mismo ahogado que de un tiro.” Tales fueron sus palabras en el instante de mayor peligro.</p><p>Al fin, el 24 de marzo de 1896, pisa, al mando de un buen contingente de hombres, el suelo de la patria. Apenas el general Gómez sabe de su desembarco, le confía la Jefatura del Departamento de Oriente. Investido con tan alto mando, organiza las fuerzas cubanas todas que operan en el territorio de su mando, bate a los españoles sin descanso, hasta no dejarlos abandonar las poblaciones. Toma a Guáimaro, incendia a Jiguaní, destruye Guamo, asalta y rinde a Victoria de las Tunas y luego a Guisa, poniendo de esta manera término brillante a su carrera militar: de militar cubano; ¡de libertador!</p><p>Durante la guerra de los Estados Unidos con España, supo también cumplir con su deber. Cuando la toma de Santiago de Cuba, auxilió al Ejército norteamericano tan eficientemente, que mereció de los jefes de aquél los beneplácitos.</p><p>Terminada la guerra, el quinto cuerpo del Ejército Libertador lo eligió representante a la Asamblea de la Revolución cubana; luego fue designado Presidente de la comisión especial que había de ir a Washington a recabar los auxilios indispensables para el licenciamiento de las fuerzas cubanas; y a Washington fue, presintiendo la muerte. Allí recibió la puñalada traidora, la puñalada del frío, que pudo lo que no pudieron las balas españolas; que pudo acabar con aquella existencia, paralizar para siempre aquella mano enérgica y firme que guió tantas veces a sus soldados a la pelea y señaló, severa, a los hijos de su corazón el camino áspero del deber. . . Murió entonces, y, sin embargo, es ahora cuando más podemos llorar su caída, ahora que han pasado sobre Cuba tantas tempestades de dolor y de miseria, que él, con la autoridad de su grandeza, tal vez hubiera podido evitar...</p><h3>Referencia bibliográfica (MLA)</h3><p>Carbonell, Néstor. “Calixto García Íñiguez.” Próceres: Ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 93–97.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>

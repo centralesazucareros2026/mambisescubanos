@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>José Maceo Grajales | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>José Maceo Grajales</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>José Maceo Grajales</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>Hay vidas que parecen cuento: la del general José Maceo es una de esas. Sus proezas; sus asaltos, merodeos, combates, fugas milagrosas, dijéranse invención de la fantasía más que realidad. El dios de la guerra forjó su espíritu, indócil y arrebatado, a la vez que noble y compasivo. Muchos hijos valientes ha tenido Cuba en sus luchas por la independencia: algunos acaso tan valientes como él; ¡pero ninguno más que él! Como Aquiles, como Héctor, los héroes de la homérica leyenda, José Maceo fue largo tiempo protegido por las divinidades. De ahí que la muerte lo respetara durante aquellos diez años de continuo bregar, de diario combatir, de constante coqueteo con el peligro. El fue el primogénito de los Maceo, ¡legión de bravos! El fue el Páez cubano: ¡el huracán hecho hombre!</p><p>En un oscuro rincón de la provincia oriental, nació y pasó los primeros años de su vida. Adolescente, no fue al colegio a aprender lo que eran las montañas y los bosques y los ríos: subiendo las primeras, atravesando los segundos, vadeando los terceros se los aprendió de memoria. ¿La libertad? La libertad aprendió a amarla a la sombra de la esclavitud. No hay maestro que mejor enseñe a amar la justicia, que la injusticia. ¡A amarla y a defenderla! El grito de rebeldía lanzado en Yara por Carlos Manuel de Céspedes lo halla en pie. A él y a los suyos. Siete eran y el padre, y juntos todos sentaron plaza de soldado bajo la bandera roja, blanca y azul; bajo la bandera de la patria, dispuestos a conquistar sus derechos.</p><p>Muerto el padre, al lado de su hermano Antonio, jefe antes que él, combate, ganándose los ascensos a tiros y machetazos. Durante la década sangrienta y gloriosa, asiste a cientos de hechos de armas. Una ocasión, Policarpo Pineda, llamado familiarmente Rustán, famoso entre las huestes libertadoras por su temerario valor, retó a tres de los Maceo, entre estos a José, a ver cuál se portaba mejor en el encuentro próximo. Aceptado el reto, asaltan un convoy, destrozando completamente al enemigo. En el lance salieron heridos los cuatro justadores, a la vez que convencidos cada uno de ellos del valor de los restantes. En el ataque al cafetal Indiana, ya capitán, a las órdenes del general Máximo Gómez, fue herido de gravedad. Otra ocasión, enterado de que su hermano Antonio, acribillado a balazos en la acción de Barajagua, era transportado en una camilla, casi moribundo bajo la persecución de los españoles, constitúyese en su defensor constante. Diez días consecutivos duró la peregrinación aquella. El caudillo glorioso, en andas y seguido de su séquito hambriento, huía del enemigo, ansioso de apoderarse de la codiciada presa. Pero entre el enemigo y Antonio, iba José, defendiendo como un león cada palmo de tierra.</p><p>Herido en el encuentro de la loma de Báguano, herido de tal modo que se le paralizaron las válvulas del corazón, cuando su gente afligida se disponía a cargar su cuerpo inerte, se irguió resuelto, montó a caballo, y marchó sobre los contrarios, arrebatándoles la bandera y haciéndolos huir a la desbandada. Poco antes de firmarse el pacto del Zanjón, con sólo quince hombres, ataca en Pinar Redondo al batallón de Reus, matando a su jefe, el coronel Gonzalo. Días antes de firmarse la paz, poco faltó para que el general Martínez Campos cayera en su poder prisionero. Andaba José Maceo, seguido de sus fieles, acechando el momento propicio para dar un golpe de efecto que echara a rodar por el suelo el altar de las intrigas y componendas. En busca de esta oportunidad se encamina al Songo, donde se entera de que el general Martínez Campos se encuentra en el poblado del Cristo, y hacia allí se dirige. Pero no atacó al Capitán General español, porque supo que con él se encontraba un cubano prominente tratando precisamente de la paz.</p><p>Terminada al fin la guerra de los diez años, se va a vivir a la ciudad de Santiago, lugar donde un año después dio de nuevo el grito de libertad, en combinación con Guillermón Moncada, Flor Crombet, Quintín Bandera y otros jefes. En marzo de 1880, hace prisionero al capitán del Ejército español, Enrique Ubieta, hermano de Emilio Ubieta, muerto gloriosamente en la batalla de las Guásimas, defendiendo los ideales de la revolución. A Ubieta, Maceo lo puso en libertad. Más tarde, en Arroyo de Agua, emboscado, espera la columna del teniente coronel Pujón y la destroza, haciéndole diecisiete muertos, y cerca de cincuenta heridos, entre estos, el jefe.</p><p>Hecha la paz nuevamente, es enviado junto con otros compañeros, a los presidios de África. Confinado a las Chafarinas, allí estaba, cuando con el fin de ponerlo en lugar más seguro, concibieron el plan de trasladarlo a Ceuta. El vapor que había de conducirlo a su nueva cárcel hizo escala en Cádiz, lugar donde, de acuerdo con algunos deportados cubanos, entre los que se hallaba Calixto García, logra fugarse en compañía de su mujer y de su hijo. Llega a Tánger, pero de este lugar tiene que salir precipitadamente, yendo entonces a refugiarse en Gibraltar, posesión inglesa. Con conocimiento España del arribo de los prófugos a Gibraltar, solicita su extradición, a lo que el Gobernador de aquel peñón accede sin consultar a su Gobierno. Entregado de nuevo a las autoridades españolas, es encerrado en el castillo de Pamplona. Al cabo de algunos meses, por gestiones de Inglaterra, fue trasladado a la plaza de Mahón, de donde pudo evadirse pasando primero a Argelia, luego a Francia, y por último a Panamá. Más tarde se trasladó a Costa Rica, tierra donde a puro esfuerzo, en lucha abierta con la naturaleza, levantó su hogar, alzó su tienda de peregrino de la libertad.</p><p>De su vida plácida de campesino fue a sacarle la propaganda del Partido Revolucionario Cubano,—la estupenda obra de Martí. En Costa Rica, junto con su hermano y Flor Crombet, esperó la hora, siempre alerta. En compañía de estos y de otros jefes, embarcóse en una pequeña embarcación nombrada Honor, con rumbo a Cuba. A las playas de Duaba, Baracoa, fueron a dar. En ella desembarcan en pleno día, armados y resueltos. A la vista de la ciudad sorprendida ocupan una casa situada sobre un cerro. Allí comienza a unírseles la gente. Informados de que viene a atacarlos una columna española, la esperan y la hostilizan y la rechazan. Celebrada la primera función de guerra, se internan en el monte.</p><p>Después de varios días de marchar sin tregua, perseguidos de cerca por el enemigo, se detienen a descansar en una casa situada en un lugar llamado Palmarito, donde son sorprendidos. Pelean allí cuerpo a cuerpo y como fieras. Allí murió Crombet, caballeroso y bravo, y otros cayeron prisioneros. José Maceo quedó solo, descalzo, perdido en las sierras de Baracoa. Trece días anduvo así, hambriento y sediento, sin encontrar dónde apagar la sed ni matar el hambre. En el desamparo, no tiene más compañero que su rifle y cien cápsulas. ¿Alimento? Alguna que otra ave que caza y come cruda, y alguna que otra fruta silvestre. Una vez, ya en el colmo de la desesperación, después de haber andado cuarenta leguas, halla un camino ancho, por el cual se echa a andar rifle en mano y el dedo en el gatillo. Apenas había caminado una legua, llega a una estancia, a un pequeño bohío. El dueño del sitio le dice que la revolución está fracasada, lo que lo hace sufrir enormemente, pero no cejar. En marcha de nuevo, oye gente que se acerca y se dispone a morir.—¡Alto! ¿Quién va? —dijo. Y le contestaron:—Cuba.—¿Qué gente? —repuso. Y le respondieron:—¡De Periquito Pérez! Se había salvado, estaba entre hermanos.</p><p>Tan pronto como se vio al frente de alguna tropa, se reanima, es otro hombre, es decir, vuelve a ser quien era. Cuando el general Gómez y Martí lo encontraron, ya al frente de unos quinientos soldados, combatía a diario. ¡Acabado de batirse y triunfar en Arroyo Hondo, abrazó a Martí y a Gómez! Después... después combate—y siempre vencedor—en Jobito, Ramón de las Yaguas, Sao del Indio, Sagua de Tánamo y otros lugares, hasta que al fin, sucumbe en la loma del Gato, peleando heroicamente, denodadamente contra los amos de su tierra, mientras las palmas todas se inclinaban pesarosas y los ríos murmuraban una plegaria...</p><h3>Referencia bibliográfica</h3><p>Carbonell, Néstor. “José Maceo.” Próceres: Ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 171–176. Internet Archive, https://archive.org/details/prceresensayosbi00carb_0.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>

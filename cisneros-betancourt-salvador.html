@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Salvador Cisneros Betancourt | Los Mambises de Cuba</title>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Georgia', serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        
+        /* Header patriótico */
+        header {
+            background: linear-gradient(135deg, #002A54 0%, #8B0000 50%, white 50%, white 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flag-overlay {
+            background: 
+                linear-gradient(135deg, transparent 0%, transparent 33%, 
+                #8B0000 33%, #8B0000 66%, 
+                #002A54 66%, #002A54 100%);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .header-content {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 40px;
+            border: 3px solid #D4AF37;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .header-content .subtitle {
+            font-size: 1.5em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header-content .years {
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: #2a2a2a;
+            padding: 50px;
+            margin-bottom: 50px;
+            border: 3px solid #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .hero h2 {
+            font-size: 2.5em;
+            color: #D4AF37;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #d0d0d0;
+        }
+        
+        /* Timeline section */
+        .timeline-intro {
+            background: #8B0000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+        
+        .timeline-intro h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid de guerras */
+        .wars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin: 50px 0;
+        }
+        
+        .war-card {
+            background: #2a2a2a;
+            padding: 35px;
+            border: 2px solid #D4AF37;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        
+        .war-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            border-color: #8B0000;
+        }
+        
+        .war-card h3 {
+            font-size: 2em;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .war-card .war-years {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .war-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .war-card a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s;
+        }
+        
+        .war-card a:hover {
+            background: #D4AF37;
+            color: #1a1a1a;
+        }
+        
+        /* Sections grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .section-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-left: 5px solid #D4AF37;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .section-card:hover {
+            background: #333;
+            border-left-color: #8B0000;
+        }
+        
+        .section-card h3 {
+            font-size: 1.8em;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        
+        .section-card p {
+            color: #d0d0d0;
+            margin-bottom: 20px;
+        }
+        
+        .section-card a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .section-card a:hover {
+            color: white;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background: #002A54;
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px double #D4AF37;
+            border-radius: 10px;
+        }
+        
+        .quote-section blockquote {
+            font-size: 1.8em;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .quote-section cite {
+            font-size: 1.2em;
+            color: #D4AF37;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            border-top: 5px solid #D4AF37;
+            color: #d0d0d0;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .footer-flag {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+     .directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;margin:25px 0;} .directory li {background:#2a2a2a;border-left:4px solid #D4AF37;padding:16px;color:#FFFFFF;font-size:20pt;border-radius:5px;} .back {color:#D4AF37;} .back:hover {color:white;} @media(max-width:600px){.header-content h1{font-size:1.8em}.header-content,.hero{padding:20px}} </style>
+<style>.directory a{color:#fff;text-decoration:none;display:block}.directory a:hover,.bio a{color:#D4AF37}.hero p{line-height:1.8}.bio h3{color:#D4AF37;margin:24px 0 12px}.bio .source{font-size:1em;color:#D4AF37}.status{font-size:0.65em;color:#D4AF37;display:block}</style></head><body><header>
+<div class="flag-overlay">
+<div class="header-content">
+<h1>Salvador Cisneros Betancourt</h1>
+<div class="subtitle">Los Mambises de Cuba</div>
+<div class="years">1868 - 1898</div>
+</div>
+</div>
+</header><main class="container"><a class="back" href="generales.html">← Volver a Generales</a><article class="hero bio" style="margin-top:25px"><h2>Salvador Cisneros Betancourt</h2><h3>Biografía</h3><p class="source">Autor original: Néstor Carbonell · Próceres (1928)</p><p>¿Fue niño Salvador Cisneros Betancourt y corrió tras las mariposas? ¿Fue joven, y madrigalizó junto a bellas mujeres? Forzosamente fue niño y fue joven y en sus manos se hicieron polvo muchas leves alas, y escuchándolo se estremecieron de pasión algunos tiernos corazones. Pero nadie lo recuerda así, sino hombre ya, barbado y canoso, dando cuando la primera guerra la espalda a la ciudad natal y a su familia, para ir, armado caballero, a jurar fidelidad a la patria, en el altar alzado entonces, no entre luces y flores, sino entre fuego y sangre; llevando luego la República toda revuelta y enconada sobre los hombros; guardando, cuando el pacto del Zanjón, como imagen bendita, la bandera gloriosa; consagrando a ella, durante los diez y siete años de paz humillante, todo el ardor de su pensamiento y toda la energía de su espíritu.… Y, cuando la última guerra, levantándose apenas escuchó que de nuevo se estaba peleando por el honor de los cubanos, volviendo a personificar su pueblo. Siendo luego, en la paz, como el abuelo de sus compatriotas todos, por la constante vigilancia en su favor, y por la veneración que supo inspirarles…</p><p>Puerto Príncipe, Camagüey, fue la ciudad de su nacimiento. Niño aún marcha a los Estados Unidos, donde permanece estudiando siete años, al cabo de los cuales vuelve al lado de los suyos: a su casa, a su pueblo, a su patria. En la tierra de Washington adquirió conocimientos y tonificó su alma. ¡No hay medicina como la libertad! Así, nutrido de democracia y de derecho, se establece en el Camagüey, donde es mimado por el amor y la fortuna. Años después, es electo Alcalde, puesto que desempeñó con el beneplácito de todos. Como autoridad, lo mismo que como particular, no hubo entonces obra caritativa, obra humanitaria, que no contara con su apoyo, ni empresa tendiente al desarrollo y bienestar de sus paisanos que no contara con su ayuda. Rico—y no egoísta— derramaba el bien a manos llenas. Señor de la generosidad, era dadivoso como un príncipe. De los príncipes tenía la largueza. ¿Quería hacer un regalo? Pues daba sus tierras, contándolas, no por metros, sino por caballerías.</p><p>Desde muy joven sintió latir el corazón por las desventuras de su país. En junio de 1866, después de aquella asonada conocida en la Historia por la de Bembeta Paso, se organizó en Camagüey una Junta Revolucionaria compuesta principalmente por él y por Manuel Ramón Silva, Carlos Varona Torres y otras prestigiosas personalidades. Al siguiente año, constituyó, junto con Eduardo Arteaga, la logia masónica Tínima, logia a la que se afiliaron al momento cuantos querían y sentían la necesidad de conspirar contra el poder tiránico que los vejaba. Fue entonces también que empezó en Bayamo a agitarse el espíritu revolucionario, y que habiendo tenido de ello conocimiento, acordaron secundar a los orientales en sus anhelos de libertad, razón ésta por la cual se tomó el acuerdo de nombrar una comisión—a Salvador Cisneros Betancourt y a Carlos Varona— para que conferenciaran con los comisionados de Oriente y se pusieran de acuerdo en cuanto a la forma en que se había de llevar a cabo el movimiento armado.</p><p>En la reunión habida, los orientales declararon que estaban dispuestos a levantarse el día tres de agosto de 1868. Cisneros Betancourt expuso que no estaban—él y Mola—facultados para aceptar resoluciones tan violentas. Regresan a Camagüey donde dan cuenta de su actitud a la Junta Revolucionaria. No obstante el no haber aceptado la fecha del movimiento, comienzan a hacer una activa propaganda, francamente revolucionaria. De nuevo comisionado él junto con Augusto Arango, para otra reunión con los orientales, hace un viaje a caballo hasta las Tunas y de ahí a San Miguel, lugar éste destinado para la entrevista, y donde ya los esperaban los otros: Francisco Vicente Aguilera, Francisco Maceo Osorio y Pedro Figueredo. En esta reunión quedó aplazado el movimiento para el año de 1869. Convenido esto, salió Salvador Cisneros para la Habana, con el fin de ponerse al habla y de acuerdo con los cubanos separatistas de la capital. En la Habana se entrevista con José Ramón Retancourt, Manuel de Armas, Conde de Pozos Dulces, Pérez Puello, Antonio Zambrana, Bellido de Luna, Carlos de Varona, y por último, con Morales Lemus, hombre de grandes y merecidos prestigios, el que le promete su concurso y el de Aldama, a la sazón fuera de Cuba.</p><p>Laborando, regando entre los habaneros la semilla de la rebeldía, lo sorprende el alzamiento en Yara de Carlos Manuel de Céspedes. Pasada la sorpresa de los primeros instantes, emprende viaje al Camagüey, y apenas llega, da órdenes a Jerónimo Bouza Agramonte para que con los hombres que pueda secunde el movimiento iniciado en Oriente. Bouza así lo hace el día 4 de noviembre, y el 9, abandona él la ciudad, y seguido de muchos hombres, se le reúne en Sibanicú. A poco se constituye el Comité del Centro, y es nombrado su Presidente. Más tarde, al proclamarse en Guáimaro la República de Cuba, es nombrado Presidente de la Cámara de Representantes. Investido de tan al- ta representación asiste a numerosos combates, dando siempre en ellos pruebas de valor y serenidad. Después, depuesto Céspedes de Presidente, lo sustituye él. Fueron aquellos días de su mando, días oscuros, días tristes en que en plena revolución, en plena República en armas, se vio, como en la Roma antigua, surgir un patriciado soberbio e insolente y una plebe voluble e indisciplinada—patriciado y plebe, que ora adoraba a César, ora parecía exaltada y aplaudía a los Gracos...</p><p>Cuando Spotorno lo sustituyó en la Presidencia de la República, continuó de Representante. Y cuando la Cámara se reunió en sesión extraordinaria, el día ocho de febrero de 1878, para tratar de la paz, de una paz bajo la bandera de España, de una paz que no era paz con libertad, paz con decoro, paz con derechos; de una paz que no era aquella por la cual él se había echado al monte a morir, protestó enérgicamente, con palabras que serán siempre prenda de magnífica grandeza y firme resolución… Vino luego, a pesar de su protesta, el pacto del Zanjón; volvió la patria a vestir su traje de presidiario o de criado, y Cisneros Betancourt se fue a New York, lugar donde continuó laborando, esperanzado todavía en la creencia de poder encontrar de nuevo cubanos con quienes combatir hasta vencer.</p><p>Y vino la tregua, la tregua de diez y siete años. Luego supo que Martí, el evangélico Martí, ha- bía logrado unir a los cubanos dispersos, en un solo ideal, y lleno de fe esperó, arma al hombro, la hora del honor. Y cuando la hora llegó, cuando volvió a repercutir en los campos de la patria libre el grito de Cuba libre, Salvador Cisneros Betancourt volvió a abandonar las comodidades de su casa rica, y al frente de un puñado de jóvenes valerosos se fue a encarar la muerte, con la misma fe que la había encarado antes. Asiste a los primeros encuentros al mando de su hueste bisoña. En todos da pruebas de su valor. Más tarde, fue presidente nuevamente de la República en armas. Deja de serlo, para ser sustituido por Masó, y él siempre lo mismo: ¡inalterable en su patriotismo! Luego fue la paz y la República, y fue en ella, más que un hombre, un símbolo, el símbolo de todos los sueños puros, el símbolo del desinterés y la hidalguía cubanos.</p><p>Su vida fue una línea recta, ejemplo que debieran seguir, imitar, cuantos por intereses y odios personales hacen de su vida un zigzag de sangre, un laberinto de intrigas en el cual a veces, la patria parece perderse…</p><h3>Referencia bibliográfica (MLA)</h3><p>Carbonell, Néstor. “Salvador Cisneros Betancourt.” Próceres: Ensayos biográficos, Montalvo y Cárdenas, 1928, pp. 67–72.</p></article><a class="back" href="generales.html">← Volver a Generales</a> · <a class="back" href="index.html">Inicio</a></main><footer>
+<div class="footer-flag">🇨🇺</div>
+<p><strong>Los Mambises de Cuba</strong></p>
+<p>Guerras de Independencia 1868-1898</p>
+<p style="margin-top: 20px; font-size: 0.9em;">
+            Preservando la memoria de quienes lucharon por la libertad de Cuba
+        </p>
+<p style="margin-top: 15px; font-size: 0.85em; opacity: 0.7;">
+            📧 Contacto: [email] | 🇨🇺 Proyecto histórico sin fines de lucro © 2026
+        </p>
+</footer></body></html>
